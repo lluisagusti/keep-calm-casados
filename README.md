@@ -28,48 +28,6 @@ Estas cartas tienen más excusas que invitados y menos tiempo libre que una sueg
 - **Ilustraciones** para el sitio y una galería de cartas.
 - Licencias declaradas: **MIT** para el código y **CC BY-NC-SA 4.0** para las cartas y el contenido.
 
-## Requisitos
-
-- Node.js 18 o superior (se recomienda Node.js 20 o posterior).
-- npm.
-- Git y acceso de escritura al repositorio para publicar.
-
-## Empezar
-
-```bash
-npm install
-npm run dev
-```
-
-`npm run dev` genera `dist/` y sirve el sitio localmente en <http://127.0.0.1:4174/>.
-
-Otros comandos:
-
-```bash
-npm run build      # genera dist/ sin iniciar un servidor
-npm run preview    # sirve el dist/ existente en http://127.0.0.1:4174/
-npm run deploy     # construye y publica dist/ en la rama gh-pages
-```
-
-## Publicar en GitHub Pages
-
-El sitio se publica desde la rama `gh-pages` usando la dependencia `gh-pages`. Para actualizarlo:
-
-```bash
-npm run deploy
-```
-
-El script `predeploy` ejecuta primero `npm run build`; después, `gh-pages -d dist -b gh-pages --dotfiles` publica el contenido de `dist/`. Necesitas permisos de escritura al repositorio configurados para Git.
-
-En GitHub, configura **Settings → Pages → Build and deployment → Deploy from a branch** y selecciona `gh-pages` / `(root)`. La URL de este sitio es <https://lluisagusti.github.io/keep-calm-casados/>.
-
-No hay un workflow de GitHub Actions en este repositorio: la publicación se inicia ejecutando `npm run deploy`.
-
-### Ramas y archivos generados
-
-- `main`: código fuente, datos, scripts y configuración.
-- `gh-pages`: sitio estático publicado; se crea o actualiza con `npm run deploy`.
-- `dist/` y `node_modules/` están excluidos de Git mediante `.gitignore`.
 
 ## Añadir o modificar cartas
 
