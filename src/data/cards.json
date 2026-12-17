@@ -1,0 +1,7262 @@
+[
+ {
+  "id": 1,
+  "slug": "001-la-suegra",
+  "code": "CÓD. CAS. 001",
+  "exp": "EXP. Nº 001/110",
+  "title": "LA SUEGRA",
+  "subtitle": "La Emperatriz del Fin de Semana",
+  "type": "Bestia",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": true,
+  "rare": true,
+  "fullArt": false,
+  "serial": 49,
+  "serialMax": 250,
+  "patience": 90,
+  "bb": 14,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "RECORDATORIO PERPETUO",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival queda FICHADO: cada vez que opine, todos",
+     "lo miran como a un vendedor de seguros."
+    ]
+   },
+   {
+    "name": "NUDO EN LA GARGANTA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival queda emocionado y confundido a la vez: pierde 1 de COR",
+     "y gana una conversación de dos horas en la cama."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · DERECHO DINÁSTICO:",
+   "lines": [
+    "El rival pierde 1 de PACIENCIA por cada tarea que",
+    "terminó y nadie notó."
+   ]
+  },
+  "quote": [
+   "«No es que me odie: es que me considera una franquicia.»",
+   "«Y quiere royalties.»"
+  ],
+  "attention": [
+   "Atención: esta carta no se puede bloquear; aparece sin avisar y se queda a comer.",
+   "Si el rival sonríe, la suegra entiende que le está dando permiso."
+  ],
+  "seal": "Revisado por Nadie",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · HOLOGRÁFICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 2,
+  "slug": "002-el-cunado",
+  "code": "CÓD. CAS. 002",
+  "exp": "EXP. Nº 002/110",
+  "title": "EL CUÑADO",
+  "subtitle": "El Asesor Financiero del Desastre",
+  "type": "Bestia",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": true,
+  "rare": true,
+  "fullArt": false,
+  "serial": 86,
+  "serialMax": 250,
+  "patience": 80,
+  "bb": 15,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "LLAMADA A LA SUEGRA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D6"
+    ],
+    "desc": [
+     "Si el rival dice \"tú decide\", esta carta le devuelve",
+     "la decisión y la culpa a partes iguales."
+    ]
+   },
+   {
+    "name": "PROMESA DE AÑO NUEVO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival queda VOLADO: todos sus consejos son ignorados",
+     "y su silla, relegada al garaje."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · EMPRENDIMIENTO FAMILIAR:",
+   "lines": [
+    "Si el rival propone plan con sus amigos, esta carta",
+    "le recuerda su compromiso con la mesa familiar."
+   ]
+  },
+  "quote": [
+   "«Me dijo que era una inversión segura: un barco.»",
+   "«Un barco que ya se hundió dos veces. Una por mi dinero y otra por su orgullo.»"
+  ],
+  "attention": [
+   "Atención: sus consejos no son consejos, son una estafa con árbol genealógico.",
+   "Si le prestas atención, te pide una colaboración."
+  ],
+  "seal": "Cobrado en Brunch",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · HOLOGRÁFICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 3,
+  "slug": "003-el-grupo-de-whatsapp",
+  "code": "CÓD. CAS. 003",
+  "exp": "EXP. Nº 003/110",
+  "title": "EL GRUPO DE WHATSAPP",
+  "subtitle": "La Corte Suprema de la Familia Política",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": true,
+  "rare": false,
+  "fullArt": false,
+  "serial": 123,
+  "serialMax": 250,
+  "patience": 70,
+  "bb": 10,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "SONRISA DE COMPROMISO",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival queda congelado: no puede usar su ataque más fuerte",
+     "en el siguiente turno ni la excusa de \"no me avisaste\"."
+    ]
+   },
+   {
+    "name": "CAFÉ DE LA MAÑANA (FRÍO)",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival queda FICHADO: cada vez que opine, todos",
+     "lo miran como a un vendedor de seguros."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · NOTIFICACIÓN PERMANENTE:",
+   "lines": [
+    "Si el rival dice \"ya voy\", esta carta le quita 1 de PACIENCIA",
+    "y se queda mirando la puerta."
+   ]
+  },
+  "quote": [
+   "«Se llama \"Familia ♥\". Entré por amor y me quedé por miedo.»",
+   "«Trescientas notificaciones para decidir qué se come el domingo.»"
+  ],
+  "attention": [
+   "Atención: salir del grupo es un acto terrorista; no leerlo, una depresión.",
+   "Si respondes en 30 segundos, ya estás implicado en el juicio del año."
+  ],
+  "seal": "Avalado por la Abuela",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · HOLOGRÁFICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 4,
+  "slug": "004-happy-wife-happy-life",
+  "code": "CÓD. CAS. 004",
+  "exp": "EXP. Nº 004/110",
+  "title": "HAPPY WIFE, HAPPY LIFE",
+  "subtitle": "La Filosofía del Rehén Sonriente",
+  "type": "Herramienta",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": true,
+  "rare": true,
+  "fullArt": false,
+  "serial": 160,
+  "serialMax": 250,
+  "patience": 100,
+  "bb": 16,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "INVITACIÓN DE ÚLTIMA HORA",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 2 de PACIENCIA y 1 de COR, y explica su vida",
+     "a un desconocido en la barra del bar."
+    ]
+   },
+   {
+    "name": "MORDISCO DE SOLEDAD",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival pierde 1 de PACIENCIA y 1 de COR por cada plato",
+     "que lavó su pareja mientras él miraba el teléfono."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · PAZ POR RENDICIÓN:",
+   "lines": [
+    "Si el rival intenta irse a dormir sin hablar, esta carta",
+    "lo sigue hasta la cama y apaga la luz a propósito."
+   ]
+  },
+  "quote": [
+   "«No es una filosofía: es un acuerdo de rendición con flores.»",
+   "«Firmado por mí. Decorado por ella.»"
+  ],
+  "attention": [
+   "Atención: esta carta convierte cada discusión en una derrota educada.",
+   "Si el rival parece contento, probablemente ya firmó."
+  ],
+  "seal": "Pendiente de Disculpa",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · HOLOGRÁFICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 5,
+  "slug": "005-el-contrato-prenupcial",
+  "code": "CÓD. CAS. 005",
+  "exp": "EXP. Nº 005/110",
+  "title": "EL CONTRATO PRENUPCIAL",
+  "subtitle": "El Romanticismo con Letra Pequeña",
+  "type": "Herramienta",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": false,
+  "rare": true,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 60,
+  "bb": 12,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "HORA DE LA VERDAD",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D4"
+    ],
+    "desc": [
+     "El rival pierde 2 de BB y 1 de COR, y su pareja se entera",
+     "de que había una oferta que no pensaba contarle."
+    ]
+   },
+   {
+    "name": "SACRIFICIO DE MADRUGADA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de VOL CD 14 o queda",
+     "PENDIENTE DE DISCULPA y habla solo de su niñez."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · LETRA PEQUEÑA:",
+   "lines": [
+    "Una vez por turno, esta carta puede traer a la suegra",
+    "a la mesa: el rival pierde 2 de COR y una silla."
+   ]
+  },
+  "quote": [
+   "«Lo nuestro es para siempre, pero por si acaso: párrafo, cláusula y notario.»",
+   "«Ella lo llamó \"falta de confianza\"; su abogado, \"previsión\".»"
+  ],
+  "attention": [
+   "Atención: el amor es eterno; la separación de bienes, también.",
+   "Si el rival pide leerlo antes de casarse, ya sabes quién gana."
+  ],
+  "seal": "Aprobado con Reservas",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · RARA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 6,
+  "slug": "006-la-boda",
+  "code": "CÓD. CAS. 006",
+  "exp": "EXP. Nº 006/110",
+  "title": "LA BODA",
+  "subtitle": "El Evento Benéfico de la Dignidad",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 80,
+  "bb": 16,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "CHANTAJE EMOCIONAL",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de CON CD 14 o queda",
+     "resoplante durante tres turnos y una sobremesa."
+    ]
+   },
+   {
+    "name": "INSUFICIENCIA DE OK",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "Si el rival contesta el mensaje, esta carta hace el doble de daño",
+     "y le quita la cena del viernes."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · PROTOCOLO DEL BANQUETE:",
+   "lines": [
+    "Si el rival se queda callado, esta carta le gana 1 de COR",
+    "y le pregunta \"¿te pasa algo?\" con toda tranquilidad."
+   ]
+  },
+  "quote": [
+   "«Fue el día más feliz de su vida. El mío, uno de los más caros.»",
+   "«Al final, el vestido costó más que mis tres trajes y mi jubilación.»"
+  ],
+  "attention": [
+   "Atención: esta carta convoca a dos familias, tres fotógrafos y catorce rencores.",
+   "El banquete suele sobrevivir a todas las alianzas de la mesa."
+  ],
+  "seal": "Archivado en la Nevera",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 7,
+  "slug": "007-la-hipoteca",
+  "code": "CÓD. CAS. 007",
+  "exp": "EXP. Nº 007/110",
+  "title": "LA HIPOTECA",
+  "subtitle": "El Amor con Interés Compuesto",
+  "type": "Terreno",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": true,
+  "rare": true,
+  "fullArt": false,
+  "serial": 21,
+  "serialMax": 250,
+  "patience": 90,
+  "bb": 15,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "BOMBA DE HUMO (EN LA COCINA)",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D6"
+    ],
+    "desc": [
+     "Si el rival se queja, esta carta gana +2 de BB y",
+     "lo invita a pagar la ronda siguiente."
+    ]
+   },
+   {
+    "name": "EMBARGUE EMOCIONAL",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival queda congelado: no puede usar su ataque más fuerte",
+     "en el siguiente turno ni la excusa de \"no me avisaste\"."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · TREINTA AÑOS DE AMOR:",
+   "lines": [
+    "Si el rival llega tarde, esta carta gana +1 de daño por cada",
+    "minuto que él llama \"casi\"."
+   ]
+  },
+  "quote": [
+   "«La casa es nuestra: la hipoteca, también.»",
+   "«Y por algún motivo los números solo me miran a mí.»"
+  ],
+  "attention": [
+   "Atención: esta carta se firma con euforia, se paga a los 60 y se explica en terapia.",
+   "Si el rival dice \"mi casa\", que revise el contrato."
+  ],
+  "seal": "Sin Devolución",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · HOLOGRÁFICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 8,
+  "slug": "008-la-cuenta-conjunta",
+  "code": "CÓD. CAS. 008",
+  "exp": "EXP. Nº 008/110",
+  "title": "LA CUENTA CONJUNTA",
+  "subtitle": "La Fosa Común del Sueldo",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 70,
+  "bb": 15,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "SUSPIRO DE PACIENCIA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival queda VOLADO: todos sus consejos son ignorados",
+     "y su silla, relegada al garaje."
+    ]
+   },
+   {
+    "name": "PATADA DE LA HIPOTECA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "Si el rival intenta cambiar de tema, esta carta lo persigue",
+     "hasta la cocina y le recuerda lo de hace siete años."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · FONDO COMÚN:",
+   "lines": [
+    "Esta carta no puede ser ignorada: si el rival no la mira,",
+    "pierde 1 de COR y su pareja le pregunta por qué."
+   ]
+  },
+  "quote": [
+   "«Lo nuestro es al 50%: yo pongo el 100% y ella la confianza.»",
+   "«Y una tarjeta con mis ahorros y sus notas de voz.»"
+  ],
+  "attention": [
+   "Atención: cada compra conjunta es una conversación; cada conversación, una factura.",
+   "Si el rival pregunta \"¿en qué te gastaste esto?\", ya es tarde."
+  ],
+  "seal": "Aprobado por la Mesa",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 9,
+  "slug": "009-la-cuenta-pinguino",
+  "code": "CÓD. CAS. 009",
+  "exp": "EXP. Nº 009/110",
+  "title": "LA CUENTA PINGÜINO",
+  "subtitle": "El Tesoro Nacional de la Mentira",
+  "type": "Herramienta",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": true,
+  "rare": true,
+  "fullArt": false,
+  "serial": 95,
+  "serialMax": 250,
+  "patience": 60,
+  "bb": 16,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "AIRE ACONDICIONADO EMOCIONAL",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de PACIENCIA por cada \"ya voy\" que",
+     "no llega en el plazo prometido."
+    ]
+   },
+   {
+    "name": "SENTIMIENTO ENCONTRADO",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de BB y 1 de COR, y descubre que",
+     "su pareja ya había comprado lo mismo por internet."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · AHORRO CLANDESTINO:",
+   "lines": [
+    "Esta carta gana +1 de daño por cada vez que el rival",
+    "dice \"tú decide\" y luego rechaza la decisión."
+   ]
+  },
+  "quote": [
+   "«No es que te esconda nada: es que tengo un ahorro con nombre de animal.»",
+   "«Se llama \"cuenta pingüino\" porque nada, nada, nada.»"
+  ],
+  "attention": [
+   "Atención: esta carta solo existe hasta que tu pareja pide una transferencia.",
+   "Si el rival pregunta, niegas; si insiste, culpas al banco."
+  ],
+  "seal": "Sello de la Suegra",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · HOLOGRÁFICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 10,
+  "slug": "010-el-regalo-del-aniversario",
+  "code": "CÓD. CAS. 010",
+  "exp": "EXP. Nº 010/110",
+  "title": "EL REGALO DEL ANIVERSARIO",
+  "subtitle": "El Arte de Fallar en Cinco Idiomas",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 50,
+  "bb": 12,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "CENA FRÍA",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D4"
+    ],
+    "desc": [
+     "Si el rival contesta el mensaje, esta carta hace el doble de daño",
+     "y le quita la cena del viernes."
+    ]
+   },
+   {
+    "name": "ANILLO DE HIERRO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de PER CD 14 o queda",
+     "ENCARGADO DE LA CENA, SIN VOTO NI REMEDIO."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · INTENCIÓN NO MEDIBLE:",
+   "lines": [
+    "Esta carta puede repetir el ataque del rival, pero con",
+    "peor intención y mejor memoria."
+   ]
+  },
+  "quote": [
+   "«Ella quería \"algo con significado\". Compré una tarjeta y lo firmé yo.»",
+   "«No era lo que pedía, pero tenía intención. Creo.»"
+  ],
+  "attention": [
+   "Atención: esta carta puede fallar el regalo, el envoltorio o la fecha; rara vez las tres.",
+   "Si el rival lo abre y no dice nada, la mesa entera detecta el año."
+  ],
+  "seal": "Tres Veces Prometido",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 11,
+  "slug": "011-el-suegro",
+  "code": "CÓD. CAS. 011",
+  "exp": "EXP. Nº 011/110",
+  "title": "EL SUEGRO",
+  "subtitle": "El Único Que No Opina (Hasta Que Opina)",
+  "type": "Bestia",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 80,
+  "bb": 13,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "DISCURSO DE SOBREMESA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de AGI CD 13 o llega tarde",
+     "a la cena y con la excusa del tráfico."
+    ]
+   },
+   {
+    "name": "ÚLTIMA PALABRA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 2 de BB y 1 de COR, y su pareja se entera",
+     "de que había una oferta que no pensaba contarle."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · SILENCIO ARMADO:",
+   "lines": [
+    "Si el rival intenta cocinar, esta carta convoca a la suegra",
+    "y el rival pierde 2 de COR y el apetito."
+   ]
+  },
+  "quote": [
+   "«Es un hombre de paz: no abre la boca hasta que ya no hay remedio.»",
+   "«Y cuando la abre, ya es una tragedia griega.»"
+  ],
+  "attention": [
+   "Atención: su silencio no es aprobación; es la espera del francotirador.",
+   "Si el rival le sirve más vino, puede que firme la paz."
+  ],
+  "seal": "Firmado con Bolígrafo Ajeno",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 12,
+  "slug": "012-la-cunada",
+  "code": "CÓD. CAS. 012",
+  "exp": "EXP. Nº 012/110",
+  "title": "LA CUÑADA",
+  "subtitle": "La Crítica de Arte Guillotina",
+  "type": "Bestia",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 70,
+  "bb": 13,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "TIRÓN DE MANTA",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D6"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de PER CD 14 o queda",
+     "ENCARGADO DE LA CENA, SIN VOTO NI REMEDIO."
+    ]
+   },
+   {
+    "name": "DINAMITA EMOCIONAL",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 2 de COR y la razón; la suegra gana",
+     "una silla extra en la mesa del domingo."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · INFORME DE ESTADO:",
+   "lines": [
+    "Al final del turno, si el rival sigue de pie, esta carta",
+    "le pregunta \"¿y vas a hacer algo o qué?\"."
+   ]
+  },
+  "quote": [
+   "«No es que me critique: es que se preocupa por cómo me veo delante de ella.»",
+   "«Y también por cómo me veo delante de la mesa.»"
+  ],
+  "attention": [
+   "Atención: si le cuentas algo, aparece explicado en la próxima comida familiar.",
+   "Y con detalles que ni tú recordabas."
+  ],
+  "seal": "Firmado bajo Presión",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 13,
+  "slug": "013-la-herencia",
+  "code": "CÓD. CAS. 013",
+  "exp": "EXP. Nº 013/110",
+  "title": "LA HERENCIA",
+  "subtitle": "El Reparto de los Recuerdos y de las Casas",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 80,
+  "bb": 16,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "PUNCHLINE DE CUÑADO",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y 2 de PACIENCIA, y la mesa entera",
+     "se queda en silencio hasta que alguien pide la cuenta."
+    ]
+   },
+   {
+    "name": "ACUERDO DE SILENCIO",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de VOL CD 12 o queda",
+     "CONVENCIDO DE QUE ESTO ES AMOR."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · PRESUNCIÓN DE CODICIA:",
+   "lines": [
+    "Si el rival dice \"estoy bien\", esta carta le quita 2 de COR",
+    "y explica todo lo que le pasa delante de todos."
+   ]
+  },
+  "quote": [
+   "«Mis suegros hablan de la herencia como si ya la estuvieran gastando.»",
+   "«Y nosotros como si ya nos la hubieran quitado.»"
+  ],
+  "attention": [
+   "Atención: esta carta reparte casas, tierras y rencores a partes iguales.",
+   "Si el rival menciona \"lo que me corresponde\", guarda la vajilla."
+  ],
+  "seal": "Revisado en la Sobremesa",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 14,
+  "slug": "014-el-sofa",
+  "code": "CÓD. CAS. 014",
+  "exp": "EXP. Nº 014/110",
+  "title": "EL SOFÁ",
+  "subtitle": "El Trono de la Rendición",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": true,
+  "rare": false,
+  "fullArt": false,
+  "serial": 30,
+  "serialMax": 250,
+  "patience": 60,
+  "bb": 10,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "DEBATE DE PRESUPUESTO",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y su pareja gana 2 de PACIENCIA,",
+     "porque el argumento era tuyo desde el principio."
+    ]
+   },
+   {
+    "name": "CHISME DE PASILLO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y su pareja gana 2 de PACIENCIA,",
+     "porque el argumento era tuyo desde el principio."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · ZONA DE CONFORT:",
+   "lines": [
+    "Si el rival pide ayuda, esta carta le asigna la tarea",
+    "más incómoda y le da las gracias por adelantado."
+   ]
+  },
+  "quote": [
+   "«Aquí me siento a pensar en lo que dije mal hace siete años.»",
+   "«Ella grita desde la cocina y yo finjo que el cojín me absorbe.»"
+  ],
+  "attention": [
+   "Atención: este territorio se pierde cada vez que suena el teléfono con su nombre.",
+   "Si el rival se sienta en el medio, la negociación ha terminado."
+  ],
+  "seal": "Sello de Segunda Mano",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · HOLOGRÁFICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 15,
+  "slug": "015-el-control-remoto",
+  "code": "CÓD. CAS. 015",
+  "exp": "EXP. Nº 015/110",
+  "title": "EL CONTROL REMOTO",
+  "subtitle": "El Cetro del Sofá",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": true,
+  "rare": false,
+  "fullArt": false,
+  "serial": 67,
+  "serialMax": 250,
+  "patience": 50,
+  "bb": 9,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "REGLAMENTO DE LA CASA",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D4"
+    ],
+    "desc": [
+     "El rival queda emocionado y confundido a la vez: pierde 1 de COR",
+     "y gana una conversación de dos horas en la cama."
+    ]
+   },
+   {
+    "name": "OJO MORADO EMOCIONAL",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "Si el rival se queja, esta carta gana +2 de BB y",
+     "lo invita a pagar la ronda siguiente."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · PODER DE UN DEDO:",
+   "lines": [
+    "El rival pierde 1 de COR por cada compra conjunta",
+    "que empezó con \"es una inversión\"."
+   ]
+  },
+  "quote": [
+   "«En esta casa se decide por mayoría absoluta: la suya.»",
+   "«Tengo el control remoto, pero sin baterías. Ella tiene el botón y las decisiones.»"
+  ],
+  "attention": [
+   "Atención: ganar la guerra del control remoto no sirve si el rival controla el router.",
+   "Si el rival dice \"lo que tú quieras\", ya perdió el canal."
+  ],
+  "seal": "Pagado con Dolor",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · HOLOGRÁFICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 16,
+  "slug": "016-la-nevera",
+  "code": "CÓD. CAS. 016",
+  "exp": "EXP. Nº 016/110",
+  "title": "LA NEVERA",
+  "subtitle": "El Mausoleo de las Sobras",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 50,
+  "bb": 16,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "PÉRDIDA DE CARTERA",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y 2 de PACIENCIA, y todos",
+     "fingen no haber visto el mensaje."
+    ]
+   },
+   {
+    "name": "TREGUA DE AÑO NUEVO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "Esta carta hace +2 de daño por cada culpa que el rival",
+     "guarde en el cajón de los platos sin lavar."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · SEGURIDAD ALIMENTARIA:",
+   "lines": [
+    "Esta carta no se juega: se soporta. Si el rival la ignora,",
+    "pierde 2 de COR y cena solo."
+   ]
+  },
+  "quote": [
+   "«Nada se tira: se guarda hasta que se convierte en un experimento del gobierno.»",
+   "«Ella lo llama \"cena\"; yo lo llamo \"material de archivo\".»"
+  ],
+  "attention": [
+   "Atención: si el rival huele algo sospechoso, la culpabilidad ya está en la nevera.",
+   "Y la cena también."
+  ],
+  "seal": "Pagado a Plazos",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 17,
+  "slug": "017-la-lavadora",
+  "code": "CÓD. CAS. 017",
+  "exp": "EXP. Nº 017/110",
+  "title": "LA LAVADORA",
+  "subtitle": "El Monstruo que Come Calcetines",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 90,
+  "bb": 12,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "GOLPE DE REALIDAD",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D6"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de VOL CD 14 o queda",
+     "PENDIENTE DE DISCULPA y habla solo de su niñez."
+    ]
+   },
+   {
+    "name": "PÉRDIDA DE LA RAZÓN",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 2 de PACIENCIA y el control remoto,",
+     "que ahora está en manos del perro."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · CICLO DE RENCOR:",
+   "lines": [
+    "Si el rival usa su teléfono, esta carta gana +2 de COR",
+    "y le recuerda que hay alguien al otro lado de la mesa."
+   ]
+  },
+  "quote": [
+   "«Esta carta se come los calcetines, los derechos y la mitad de las discusiones.»",
+   "«Si falta una media, el culpable siempre es el otro.»"
+  ],
+  "attention": [
+   "Atención: el ciclo rápido dura 30 minutos; la discusión sobre el detergente, tres días.",
+   "Si el rival abre la tapa antes de tiempo, la lavadora exige sacrificios."
+  ],
+  "seal": "Sujeto a Cambios",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 18,
+  "slug": "018-la-tapa-del-inodoro",
+  "code": "CÓD. CAS. 018",
+  "exp": "EXP. Nº 018/110",
+  "title": "LA TAPA DEL INODORO",
+  "subtitle": "La Frontera de la Civilización",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 60,
+  "bb": 8,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "SILENCIO ADMINISTRATIVO",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D12"
+    ],
+    "desc": [
+     "Si el rival se ríe, pierde 2 de COR; si no se ríe,",
+     "pierde 2 de PACIENCIA y la fe en el amor."
+    ]
+   },
+   {
+    "name": "TERAPIA INVOLUNTARIA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y 2 de PACIENCIA, y todos",
+     "fingen no haber visto el mensaje."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · PROTOCOLO HIGIÉNICO:",
+   "lines": [
+    "Si el rival menciona a su ex, esta carta gana +2 de COR",
+    "y la mesa entera pide palomitas."
+   ]
+  },
+  "quote": [
+   "«Bajarla es un acto de amor. Dejarla arriba, una declaración de guerra.»",
+   "«Y la cisterna: una pregunta filosófica que nadie quiere responder.»"
+  ],
+  "attention": [
+   "Atención: esta carta nunca se cierra del todo; como el debate sobre quién la dejó así.",
+   "Si el rival la levanta, la diplomacia abandona el baño."
+  ],
+  "seal": "Secreto de Familia",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 19,
+  "slug": "019-el-aire-acondicionado",
+  "code": "CÓD. CAS. 019",
+  "exp": "EXP. Nº 019/110",
+  "title": "EL AIRE ACONDICIONADO",
+  "subtitle": "La Guerra de los 22 Grados",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 100,
+  "bb": 13,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "LUZ DE NEVERA",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de BB y 1 de COR, y descubre que",
+     "su pareja ya había comprado lo mismo por internet."
+    ]
+   },
+   {
+    "name": "ABRAZO DE OSO (FALSO)",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival pierde 1 de PACIENCIA por cada \"ya voy\" que",
+     "no llega en el plazo prometido."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · GRADO DE CONFLICTO:",
+   "lines": [
+    "Cada vez que el rival dice \"no estoy enojado\", esta carta",
+    "gana 1 de COR y el ambiente baja tres grados."
+   ]
+  },
+  "quote": [
+   "«Ella tiene frío con 22 grados; yo tengo un infarto con 25.»",
+   "«La paz del hogar depende de un botón que ninguno debería tocar.»"
+  ],
+  "attention": [
+   "Atención: por cada grado de diferencia, una capa de manta y una de reproche.",
+   "Si el rival esconde el control remoto, el calor ya es personal."
+  ],
+  "seal": "Sello de Cera y Lágrimas",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 20,
+  "slug": "020-la-manta",
+  "code": "CÓD. CAS. 020",
+  "exp": "EXP. Nº 020/110",
+  "title": "LA MANTA",
+  "subtitle": "La Guerra de Recursos Naturales",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 70,
+  "bb": 9,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "BESO DE BUENAS NOCHES (RÁPIDO)",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D4"
+    ],
+    "desc": [
+     "El rival pierde 2 de COR y la sombra de una duda",
+     "que le durará hasta el próximo aniversario."
+    ]
+   },
+   {
+    "name": "CUPIDO CON PORRA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "Si el rival dice \"tú decide\", esta carta le devuelve",
+     "la decisión y la culpa a partes iguales."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · REPARTO DESIGUAL:",
+   "lines": [
+    "El rival debe superar una salvación de SAB CD 14 o queda",
+    "CONVENCIDO DE QUE LA LISTA SE HACE SOLA."
+   ]
+  },
+  "quote": [
+   "«La cama es de los dos, pero la manta es una guerra de recursos.»",
+   "«Yo conquisto el 20%; ella tiene la mitad y el control aéreo.»"
+  ],
+  "attention": [
+   "Atención: el que tira primero la manta declara la independencia de sus pies.",
+   "Si el rival se da la vuelta, la manta se va con el enemigo."
+  ],
+  "seal": "Bendecido Contra Mi Voluntad",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 21,
+  "slug": "021-el-ronquido",
+  "code": "CÓD. CAS. 021",
+  "exp": "EXP. Nº 021/110",
+  "title": "EL RONQUIDO",
+  "subtitle": "La Serenata del Ahorcado",
+  "type": "Bestia",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 40,
+  "bb": 14,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "FOTO SIN FILTRO",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de VOL CD 12 o queda",
+     "CONVENCIDO DE QUE ESTO ES AMOR."
+    ]
+   },
+   {
+    "name": "FOTO QUE NO SALIÓ",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 2 de BB y su pareja pierde 1 de COR;",
+     "los dos culpan al banco y quedan en paz (por ahora)."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · CONTAMINACIÓN ACÚSTICA:",
+   "lines": [
+    "Una vez por turno, si el rival sonríe, esta carta le quita",
+    "1 de PACIENCIA y le devuelve la sonrisa con intereses."
+   ]
+  },
+  "quote": [
+   "«Ella duerme como un bebé. Yo, al lado, como un bebé que se ahoga.»",
+   "«Le he grabado un audio para pruebas. Necesito un perito.»"
+  ],
+  "attention": [
+   "Atención: esta carta no se combate con tapones; se combate con resignación.",
+   "Si el rival se duerme primero, el ronquido cambia de bando."
+  ],
+  "seal": "Café y Lágrimas",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 22,
+  "slug": "022-el-bano",
+  "code": "CÓD. CAS. 022",
+  "exp": "EXP. Nº 022/110",
+  "title": "EL BAÑO",
+  "subtitle": "La Última Fortaleza",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 80,
+  "bb": 10,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "VISTO A LAS 23:47",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D6"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de SAB CD 13 o queda",
+     "convencido de que tiene razón y peor para todos."
+    ]
+   },
+   {
+    "name": "PALABRA DE SUEGRA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "Si el rival se ríe, pierde 2 de COR; si no se ríe,",
+     "pierde 2 de PACIENCIA y la fe en el amor."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · TERRITORIO SAGRADO:",
+   "lines": [
+    "Si el rival la critica, esta carta le devuelve la crítica",
+    "con un detalle que él creía olvidado."
+   ]
+  },
+  "quote": [
+   "«El único lugar libre de esta casa desde que ella descubrió lo que tardo.»",
+   "«Ahora entra sin tocar a contarme su día.»"
+  ],
+  "attention": [
+   "Atención: esta carta no tiene cerradura; solo testigos.",
+   "Si el rival pide la toalla, la guerra fría ha empezado."
+  ],
+  "seal": "Visto Bueno del Cuñado",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 23,
+  "slug": "023-la-pasta-de-dientes",
+  "code": "CÓD. CAS. 023",
+  "exp": "EXP. Nº 023/110",
+  "title": "LA PASTA DE DIENTES",
+  "subtitle": "La Gran Depresión del Tubo",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 50,
+  "bb": 15,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "ABRAZO QUE AHOGA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 2 de PACIENCIA y el control remoto,",
+     "que ahora está en manos del perro."
+    ]
+   },
+   {
+    "name": "CUENTA DE LA LUZ",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de AGI CD 13 o llega tarde",
+     "a la cena y con la excusa del tráfico."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · PRESIÓN CONTINUA:",
+   "lines": [
+    "Si el rival se disculpa, esta carta gana +2 de BB",
+    "y le cobra la cena del viernes."
+   ]
+  },
+  "quote": [
+   "«Ella lo exprime desde el medio. Yo desde el odio.»",
+   "«Y un tubo nuevo cada semana, porque en esta casa nadie aprende.»"
+  ],
+  "attention": [
+   "Atención: la pasta de dientes no se termina: se transforma en reproche.",
+   "Si el rival compra un tubo nuevo, la vieja guerra pierde su motivo."
+  ],
+  "seal": "No Reclamado",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 24,
+  "slug": "024-la-toalla-mojada",
+  "code": "CÓD. CAS. 024",
+  "exp": "EXP. Nº 024/110",
+  "title": "LA TOALLA MOJADA",
+  "subtitle": "El Crimen Perfecto",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 90,
+  "bb": 11,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "DRAMA DE DOMINGO",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de PACIENCIA y 1 de COR por cada plato",
+     "que lavó su pareja mientras él miraba el teléfono."
+    ]
+   },
+   {
+    "name": "CITA EN EL SOFÁ",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 2 de PACIENCIA y 1 de COR, y explica su vida",
+     "a un desconocido en la barra del bar."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · PRUEBA CIRCUNSTANCIAL:",
+   "lines": [
+    "Una vez por turno, esta carta puede cancelar una salida",
+    "del rival y sustituirla por \"cena en casa\"."
+   ]
+  },
+  "quote": [
+   "«Se queda en el piso la mitad del tiempo.»",
+   "«La otra mitad me ataca al levantarme.»"
+  ],
+  "attention": [
+   "Atención: esta carta es un crimen sin huella, pero con testigo.",
+   "Si el rival pregunta quién la dejó ahí, la respuesta es \"nadie\"."
+  ],
+  "seal": "Aprobado por el Perro",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 25,
+  "slug": "025-el-ya-voy",
+  "code": "CÓD. CAS. 025",
+  "exp": "EXP. Nº 025/110",
+  "title": "EL \"YA VOY\"",
+  "subtitle": "El Futuro que Nunca Llega",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 60,
+  "bb": 16,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "PREGUNTA CARGADA",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D4"
+    ],
+    "desc": [
+     "El rival pierde 2 de BB y su pareja pierde 1 de COR;",
+     "los dos culpan al banco y quedan en paz (por ahora)."
+    ]
+   },
+   {
+    "name": "GOLPE DE REALIDAD",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de CAR CD 15 o queda",
+     "invitado a comer con la familia política el domingo."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · RETRASO CRÓNICO:",
+   "lines": [
+    "Si el rival discute, esta carta gana +1 de COR por cada",
+    "\"ya te lo dije\" que se diga en la mesa."
+   ]
+  },
+  "quote": [
+   "«Puede significar \"en cinco minutos\" o \"cuando se acabe la serie\".»",
+   "«Nunca significa traslado.»"
+  ],
+  "attention": [
+   "Atención: esta carta no se mueve; se consume.",
+   "Si el rival la pronuncia, el planeta entero espera."
+  ],
+  "seal": "Revisado por Nadie",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 26,
+  "slug": "026-el-estoy-a-10-minutos",
+  "code": "CÓD. CAS. 026",
+  "exp": "EXP. Nº 026/110",
+  "title": "EL \"ESTOY A 10 MINUTOS\"",
+  "subtitle": "La Física del Deseo",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 100,
+  "bb": 12,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "MANDATO DE PASILLO",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D10"
+    ],
+    "desc": [
+     "Si el rival intenta cambiar de tema, esta carta lo persigue",
+     "hasta la cocina y le recuerda lo de hace siete años."
+    ]
+   },
+   {
+    "name": "GRITO EN LA COCINA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 2 de COR y la sombra de una duda",
+     "que le durará hasta el próximo aniversario."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · ESPACIO-TIEMPO AJENO:",
+   "lines": [
+    "El rival debe superar una salvación de VOL CD 13 o queda",
+    "OBLIGADO A PEDIR PERDÓN SIN RECORDAR POR QUÉ."
+   ]
+  },
+  "quote": [
+   "«Lo dice como si fuera un número redondo.»",
+   "«Y como si el espacio-tiempo obedeciera su calendario.»"
+  ],
+  "attention": [
+   "Atención: si el rival lo cree, que se afeite.",
+   "Si el rival lo mide, descubre que la mentira tiene retraso."
+  ],
+  "seal": "Cobrado en Brunch",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 27,
+  "slug": "027-la-siesta",
+  "code": "CÓD. CAS. 027",
+  "exp": "EXP. Nº 027/110",
+  "title": "LA SIESTA",
+  "subtitle": "El Robo Sagrado del Domingo",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 70,
+  "bb": 8,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "TURNO DE CONDUCIR (CON DISCUSIÓN)",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D6"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de CAR CD 15 o queda",
+     "invitado a comer con la familia política el domingo."
+    ]
+   },
+   {
+    "name": "PÁNICO AL WHATSAPP",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y 2 de PACIENCIA, y la mesa entera",
+     "se queda en silencio hasta que alguien pide la cuenta."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · DERECHO A LA HORIZONTAL:",
+   "lines": [
+    "Mientras el rival esté en el sofá, esta carta no recibe",
+    "daño y el sofá tampoco."
+   ]
+  },
+  "quote": [
+   "«Yo aguanto toda la semana. El domingo, ella \"se recuesta un momento\".»",
+   "«Y despierta el lunes.»"
+  ],
+  "attention": [
+   "Atención: la siesta ajena es un robo; la propia, un derecho constitucional.",
+   "Si el rival duerme, los hijos declaran la independencia."
+  ],
+  "seal": "Avalado por la Abuela",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 28,
+  "slug": "028-el-carino-puedes",
+  "code": "CÓD. CAS. 028",
+  "exp": "EXP. Nº 028/110",
+  "title": "EL \"CARIÑO, ¿PUEDES…?\"",
+  "subtitle": "El Favor que Pide Permiso",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 40,
+  "bb": 13,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "ESPEJO RETROVISOR",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 2 de COR y la razón; la suegra gana",
+     "una silla extra en la mesa del domingo."
+    ]
+   },
+   {
+    "name": "ELECCIÓN DE RESTAURANTE",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de CON CD 14 o queda",
+     "resoplante durante tres turnos y una sobremesa."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · FAVOR GIGANTE:",
+   "lines": [
+    "Esta carta ignora las excusas del rival y ataca otra vez",
+    "si la excusa es \"no me avisaste\"."
+   ]
+  },
+  "quote": [
+   "«Un pequeño favor de 30 segundos que ya lleva tres horas de intentos.»",
+   "«Y un historial de búsqueda que podría usarse en un juicio.»"
+  ],
+  "attention": [
+   "Atención: cada favor incluye supervisión en tiempo real y un \"gracias\" condicional.",
+   "Si el rival dice \"ya lo hago yo\", la guerra de guerrillas comienza."
+  ],
+  "seal": "Pendiente de Disculpa",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 29,
+  "slug": "029-la-lista-de-tareas",
+  "code": "CÓD. CAS. 029",
+  "exp": "EXP. Nº 029/110",
+  "title": "LA LISTA DE TAREAS",
+  "subtitle": "La Hidra del Refrigerador",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 80,
+  "bb": 9,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "CULPA PROGRAMADA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "Si el rival intenta huir al trabajo, esta carta le manda",
+     "un audio de seis minutos y otro de siete."
+    ]
+   },
+   {
+    "name": "BOMBA DE HUMO",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "Si el rival intenta huir al trabajo, esta carta le manda",
+     "un audio de seis minutos y otro de siete."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · CRECIMIENTO INFINITO:",
+   "lines": [
+    "Si el rival propone \"hablar como adultos\", esta carta",
+    "le recuerda que el adulto que lava los platos es él."
+   ]
+  },
+  "quote": [
+   "«Ella la llama \"lista\". Yo la llamo \"prueba de la existencia de Dios\".»",
+   "«Y cada tarea completada engendra tres más.»"
+  ],
+  "attention": [
+   "Atención: si el rival tacha una tarea, felicítate: ya terminó.",
+   "Si la lista se cae del refrigerador, la casa entra en crisis."
+  ],
+  "seal": "Aprobado con Reservas",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 30,
+  "slug": "030-la-carga-mental",
+  "code": "CÓD. CAS. 030",
+  "exp": "EXP. Nº 030/110",
+  "title": "LA CARGA MENTAL",
+  "subtitle": "La Dama Invisible de la Casa",
+  "type": "Bestia",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": true,
+  "rare": true,
+  "fullArt": false,
+  "serial": 122,
+  "serialMax": 250,
+  "patience": 50,
+  "bb": 14,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "LISTA DE AGRAVIOS",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D4"
+    ],
+    "desc": [
+     "Esta carta hace +2 de daño por cada culpa que el rival",
+     "guarde en el cajón de los platos sin lavar."
+    ]
+   },
+   {
+    "name": "VÓMITO DE VERDAD",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de SAB CD 13 o queda",
+     "convencido de que tiene razón y peor para todos."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · TRABAJO NO REMUNERADO:",
+   "lines": [
+    "Al final de cada turno, esta carta roba 1 ficha de BB al rival",
+    "y la guarda en una cuenta que no piensa compartir."
+   ]
+  },
+  "quote": [
+   "«No es un monstruo con dientes: es una lista que vive en la cabeza de ella.»",
+   "«Y la mía solo contiene \"hacer la maleta\" y \"preguntar qué falta\".»"
+  ],
+  "attention": [
+   "Atención: esta carta no se puede compartir, aunque ellos digan \"ya te ayudo\".",
+   "Si el rival pregunta \"¿ya está?\", la carga mental gana 2 de COR."
+  ],
+  "seal": "Archivado en la Nevera",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · HOLOGRÁFICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 31,
+  "slug": "031-el-hombre-que-ayuda",
+  "code": "CÓD. CAS. 031",
+  "exp": "EXP. Nº 031/110",
+  "title": "EL HOMBRE QUE \"AYUDA\"",
+  "subtitle": "El Héroe de un Solo Plato",
+  "type": "Bestia",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 90,
+  "bb": 10,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "TURNO DE LIMPIEZA",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival queda FICHADO: cada vez que opine, todos",
+     "lo miran como a un vendedor de seguros."
+    ]
+   },
+   {
+    "name": "DEJADEZ ESTRATÉGICA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival queda emocionado y confundido a la vez: pierde 1 de COR",
+     "y gana una conversación de dos horas en la cama."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · MÉRITO SIN SUDOR:",
+   "lines": [
+    "El rival pierde 1 de PACIENCIA por cada tarea que",
+    "terminó y nadie notó."
+   ]
+  },
+  "quote": [
+   "«No limpia: supervisa. No cocina: calienta. No cuida: está presente.»",
+   "«Y cuando termina pregunta \"ya está, ¿no?\" con la cara del que salvó el mundo.»"
+  ],
+  "attention": [
+   "Atención: su aporte viene con banda sonora y derecho a medalla.",
+   "Si el rival lo felicita, el hombre que ayuda pide una segunda misión."
+  ],
+  "seal": "Sin Devolución",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 32,
+  "slug": "032-la-mujer-que-lo-hace-todo-sola",
+  "code": "CÓD. CAS. 032",
+  "exp": "EXP. Nº 032/110",
+  "title": "LA MUJER QUE \"LO HACE TODO SOLA\"",
+  "subtitle": "La Mártir con Agenda",
+  "type": "Bestia",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 60,
+  "bb": 15,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "PLAN DE VACACIONES",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D6"
+    ],
+    "desc": [
+     "Si el rival dice \"tú decide\", esta carta le devuelve",
+     "la decisión y la culpa a partes iguales."
+    ]
+   },
+   {
+    "name": "CARTA FUERA DE HORA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival queda VOLADO: todos sus consejos son ignorados",
+     "y su silla, relegada al garaje."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · SACRIFICIO EN PRIMERA PERSONA:",
+   "lines": [
+    "Si el rival propone plan con sus amigos, esta carta",
+    "le recuerda su compromiso con la mesa familiar."
+   ]
+  },
+  "quote": [
+   "«Tiene razón: lo hace sola. No dice que no me deja hacerlo de otra manera.»",
+   "«Y luego pregunta si hay \"algo que pueda hacer\".»"
+  ],
+  "attention": [
+   "Atención: esta carta no pide ayuda: pide testigos de su sacrificio.",
+   "Si el rival insiste en ayudar, la mártir pierde su corona."
+  ],
+  "seal": "Aprobado por la Mesa",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 33,
+  "slug": "033-el-tu-decide",
+  "code": "CÓD. CAS. 033",
+  "exp": "EXP. Nº 033/110",
+  "title": "EL \"TÚ DECIDE\"",
+  "subtitle": "La Trampa con Forma de Cortesía",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 100,
+  "bb": 11,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "REVERSO DE LA ALIANZA",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival queda congelado: no puede usar su ataque más fuerte",
+     "en el siguiente turno ni la excusa de \"no me avisaste\"."
+    ]
+   },
+   {
+    "name": "TACO DE LA ABUELA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival queda FICHADO: cada vez que opine, todos",
+     "lo miran como a un vendedor de seguros."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · LIBERTAD VIGILADA:",
+   "lines": [
+    "Si el rival dice \"ya voy\", esta carta le quita 1 de PACIENCIA",
+    "y se queda mirando la puerta."
+   ]
+  },
+  "quote": [
+   "«Ella pregunta \"¿dónde comemos?\"; yo digo \"tú decide\".»",
+   "«Y empieza la guerra de las dos indecisiones.»"
+  ],
+  "attention": [
+   "Atención: el que decide aquí no gana: elige entre dos errores.",
+   "Si el rival dice \"me da igual\", hay que sacar un mapa."
+  ],
+  "seal": "Sello de la Suegra",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 34,
+  "slug": "034-el-si-carino",
+  "code": "CÓD. CAS. 034",
+  "exp": "EXP. Nº 034/110",
+  "title": "EL \"SÍ, CARIÑO\"",
+  "subtitle": "La Oración del Casado",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 70,
+  "bb": 16,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "MIRADA QUE CONGELA",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 2 de PACIENCIA y 1 de COR, y explica su vida",
+     "a un desconocido en la barra del bar."
+    ]
+   },
+   {
+    "name": "MIRADA DE TRIBUNAL",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival pierde 1 de PACIENCIA y 1 de COR por cada plato",
+     "que lavó su pareja mientras él miraba el teléfono."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · RESPUESTA AUTOMÁTICA:",
+   "lines": [
+    "Si el rival intenta irse a dormir sin hablar, esta carta",
+    "lo sigue hasta la cama y apaga la luz a propósito."
+   ]
+  },
+  "quote": [
+   "«No es sumisión: es ahorro de energía para discusiones futuras.»",
+   "«Y una forma de no dormir en el sofá.»"
+  ],
+  "attention": [
+   "Atención: esta carta se reza en voz baja y se obedece en voz alta.",
+   "Si el rival la escucha, sabe que ganó antes de empezar."
+  ],
+  "seal": "Tres Veces Prometido",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 35,
+  "slug": "035-la-ultima-palabra",
+  "code": "CÓD. CAS. 035",
+  "exp": "EXP. Nº 035/110",
+  "title": "LA ÚLTIMA PALABRA",
+  "subtitle": "El Trofeo que Nadie Quiere",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 40,
+  "bb": 12,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "SERMONCITO EXPRESS",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D4"
+    ],
+    "desc": [
+     "El rival pierde 2 de BB y 1 de COR, y su pareja se entera",
+     "de que había una oferta que no pensaba contarle."
+    ]
+   },
+   {
+    "name": "SUEGRA DE FRANQUICIA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de VOL CD 14 o queda",
+     "PENDIENTE DE DISCULPA y habla solo de su niñez."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · VICTORIA PÍRRICA:",
+   "lines": [
+    "Una vez por turno, esta carta puede traer a la suegra",
+    "a la mesa: el rival pierde 2 de COR y una silla."
+   ]
+  },
+  "quote": [
+   "«La última palabra siempre es suya; yo solo tengo el derecho de asentir.»",
+   "«Y una opinión que, según ella, \"no cuenta porque estás cansado\".»"
+  ],
+  "attention": [
+   "Atención: esta carta puede ganar una discusión y perder la noche.",
+   "Si el rival la consigue, la cena se enfría."
+  ],
+  "seal": "Firmado con Bolígrafo Ajeno",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 36,
+  "slug": "036-el-no-estoy-enojada",
+  "code": "CÓD. CAS. 036",
+  "exp": "EXP. Nº 036/110",
+  "title": "EL \"NO ESTOY ENOJADA\"",
+  "subtitle": "El Invierno en Voz Baja",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 80,
+  "bb": 8,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "TERAPIA DE CHOQUE",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de CON CD 14 o queda",
+     "resoplante durante tres turnos y una sobremesa."
+    ]
+   },
+   {
+    "name": "SENTENCIA DE SOBREMESA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "Si el rival contesta el mensaje, esta carta hace el doble de daño",
+     "y le quita la cena del viernes."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · CLIMA EMOCIONAL:",
+   "lines": [
+    "Si el rival se queda callado, esta carta le gana 1 de COR",
+    "y le pregunta \"¿te pasa algo?\" con toda tranquilidad."
+   ]
+  },
+  "quote": [
+   "«No estoy enojada. Solo tengo una memoria perfecta y una cara que no perdona.»",
+   "«Pero no estoy enojada.»"
+  ],
+  "attention": [
+   "Atención: esta carta congela el ambiente, la manta y cualquier plan del sábado.",
+   "Si el rival pregunta \"¿seguro?\", la temperatura bajará dos grados más."
+  ],
+  "seal": "Firmado bajo Presión",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 37,
+  "slug": "037-el-estoy-bien",
+  "code": "CÓD. CAS. 037",
+  "exp": "EXP. Nº 037/110",
+  "title": "EL \"ESTOY BIEN\"",
+  "subtitle": "El Naufragio con Sonrisa",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 50,
+  "bb": 13,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "ABRAZO DE BUENOS DÍAS (FALSO)",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D6"
+    ],
+    "desc": [
+     "Si el rival se queja, esta carta gana +2 de BB y",
+     "lo invita a pagar la ronda siguiente."
+    ]
+   },
+   {
+    "name": "JUICIO FINAL",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival queda congelado: no puede usar su ataque más fuerte",
+     "en el siguiente turno ni la excusa de \"no me avisaste\"."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · NEGACIÓN DE MANUAL:",
+   "lines": [
+    "Si el rival llega tarde, esta carta gana +1 de daño por cada",
+    "minuto que él llama \"casi\"."
+   ]
+  },
+  "quote": [
+   "«No es mentira: es una versión optimista de la realidad.»",
+   "«La misma que usamos en las llamadas con la madre.»"
+  ],
+  "attention": [
+   "Atención: esta carta se hunde con dignidad, pero se hunde.",
+   "Si el rival cree que estás bien, te quedaste solo."
+  ],
+  "seal": "Revisado en la Sobremesa",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 38,
+  "slug": "038-el-silencio-tactico",
+  "code": "CÓD. CAS. 038",
+  "exp": "EXP. Nº 038/110",
+  "title": "EL SILENCIO TÁCTICO",
+  "subtitle": "La Negociación en Andropausia",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 90,
+  "bb": 9,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "NOTIFICACIÓN DE WHATSAPP",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival queda VOLADO: todos sus consejos son ignorados",
+     "y su silla, relegada al garaje."
+    ]
+   },
+   {
+    "name": "RESACA DE PALABRAS",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "Si el rival intenta cambiar de tema, esta carta lo persigue",
+     "hasta la cocina y le recuerda lo de hace siete años."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · GUERRA DE TRINCHERAS:",
+   "lines": [
+    "Esta carta no puede ser ignorada: si el rival no la mira,",
+    "pierde 1 de COR y su pareja le pregunta por qué."
+   ]
+  },
+  "quote": [
+   "«No me está ignorando: está esperando a que me dé cuenta.»",
+   "«Y lo sabe. Lo sabe desde el lunes.»"
+  ],
+  "attention": [
+   "Atención: cada minuto de silencio vale por tres vidas de \"sí cariño\".",
+   "Si el rival habla primero, pierde la batalla y la moral."
+  ],
+  "seal": "Sello de Segunda Mano",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 39,
+  "slug": "039-el-te-lo-dije",
+  "code": "CÓD. CAS. 039",
+  "exp": "EXP. Nº 039/110",
+  "title": "EL \"TE LO DIJE\"",
+  "subtitle": "El Arma de Doble Filo",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 60,
+  "bb": 14,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "CONSEJO NO SOLICITADO",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de PACIENCIA por cada \"ya voy\" que",
+     "no llega en el plazo prometido."
+    ]
+   },
+   {
+    "name": "PANTALLA NEGRA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de BB y 1 de COR, y descubre que",
+     "su pareja ya había comprado lo mismo por internet."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · VENGANZA DIPLOMÁTICA:",
+   "lines": [
+    "Esta carta gana +1 de daño por cada vez que el rival",
+    "dice \"tú decide\" y luego rechaza la decisión."
+   ]
+  },
+  "quote": [
+   "«Ya lo sé: tenías razón. Felicidades por el funeral.»",
+   "«Lo peor de tener razón es que siempre lo recuerdas delicadamente.»"
+  ],
+  "attention": [
+   "Atención: esta carta duele más por la sonrisa que por el contenido.",
+   "Si el rival la usa dos veces, la pareja pide abogado."
+  ],
+  "seal": "Pagado con Dolor",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 40,
+  "slug": "040-la-disculpa-forzada",
+  "code": "CÓD. CAS. 040",
+  "exp": "EXP. Nº 040/110",
+  "title": "LA DISCULPA FORZADA",
+  "subtitle": "El Perdón con Pistola en la Espalda",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 100,
+  "bb": 10,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "FACTURA SORPRESA",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D4"
+    ],
+    "desc": [
+     "Si el rival contesta el mensaje, esta carta hace el doble de daño",
+     "y le quita la cena del viernes."
+    ]
+   },
+   {
+    "name": "CAÍDA LIBRE",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de PER CD 14 o queda",
+     "ENCARGADO DE LA CENA, SIN VOTO NI REMEDIO."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · PERDÓN BAJO PRESIÓN:",
+   "lines": [
+    "Esta carta puede repetir el ataque del rival, pero con",
+    "peor intención y mejor memoria."
+   ]
+  },
+  "quote": [
+   "«\"Perdón\" es una palabra. \"Recibido\" no lo es.»",
+   "«Ella espera que me arrepienta; yo espero que se le pase.»"
+  ],
+  "attention": [
+   "Atención: esta carta se inclina ante la pareja y lo niega todo.",
+   "Si el rival acepta la disculpa, la siguiente pelea puede ser pospuesta."
+  ],
+  "seal": "Pagado a Plazos",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 41,
+  "slug": "041-el-canje-de-culpas",
+  "code": "CÓD. CAS. 041",
+  "exp": "EXP. Nº 041/110",
+  "title": "EL CANJE DE CULPAS",
+  "subtitle": "El Mercado de los Rencores",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 70,
+  "bb": 15,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "RECORDATORIO PERPETUO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de AGI CD 13 o llega tarde",
+     "a la cena y con la excusa del tráfico."
+    ]
+   },
+   {
+    "name": "NUDO EN LA GARGANTA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 2 de BB y 1 de COR, y su pareja se entera",
+     "de que había una oferta que no pensaba contarle."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · ECONOMÍA DEL RENCOR:",
+   "lines": [
+    "Si el rival intenta cocinar, esta carta convoca a la suegra",
+    "y el rival pierde 2 de COR y el apetito."
+   ]
+  },
+  "quote": [
+   "«Yo perdono tus faltas; tú las mías. Cada una tiene su precio.»",
+   "«Y siempre pagan los mismos: los dos.»"
+  ],
+  "attention": [
+   "Atención: esta carta no cierra una herida: la mete en una subasta.",
+   "Si el rival saca una culpa antigua, sube el precio."
+  ],
+  "seal": "Sujeto a Cambios",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 42,
+  "slug": "042-el-como-tu-quieras",
+  "code": "CÓD. CAS. 042",
+  "exp": "EXP. Nº 042/110",
+  "title": "EL \"COMO TÚ QUIERAS\"",
+  "subtitle": "La Rendición con Gramática",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 40,
+  "bb": 11,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "LLAMADA A LA SUEGRA",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D6"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de PER CD 14 o queda",
+     "ENCARGADO DE LA CENA, SIN VOTO NI REMEDIO."
+    ]
+   },
+   {
+    "name": "PROMESA DE AÑO NUEVO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 2 de COR y la razón; la suegra gana",
+     "una silla extra en la mesa del domingo."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · AMBIGÜEDAD ESTRATÉGICA:",
+   "lines": [
+    "Al final del turno, si el rival sigue de pie, esta carta",
+    "le pregunta \"¿y vas a hacer algo o qué?\"."
+   ]
+  },
+  "quote": [
+   "«Es la frase más tierna y la más peligrosa del matrimonio.»",
+   "«Según el tono, significa \"te quiero\" o \"te vas a arrepentir\".»"
+  ],
+  "attention": [
+   "Atención: esta carta se juega con una sonrisa y se paga con intereses.",
+   "Si el rival elige, luego pregunta \"¿por qué elegiste eso?\"."
+  ],
+  "seal": "Secreto de Familia",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 43,
+  "slug": "043-el-espejo-de-la-pareja",
+  "code": "CÓD. CAS. 043",
+  "exp": "EXP. Nº 043/110",
+  "title": "EL ESPEJO DE LA PAREJA",
+  "subtitle": "El Recuento de Miramientos",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 80,
+  "bb": 16,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "SONRISA DE COMPROMISO",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y 2 de PACIENCIA, y la mesa entera",
+     "se queda en silencio hasta que alguien pide la cuenta."
+    ]
+   },
+   {
+    "name": "CAFÉ DE LA MAÑANA (FRÍO)",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de VOL CD 12 o queda",
+     "CONVENCIDO DE QUE ESTO ES AMOR."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · REFLEJO INCÓMODO:",
+   "lines": [
+    "Si el rival dice \"estoy bien\", esta carta le quita 2 de COR",
+    "y explica todo lo que le pasa delante de todos."
+   ]
+  },
+  "quote": [
+   "«Nos miramos y vemos lo mismo: los dos echamos la culpa al otro.»",
+   "«Y en el fondo, los dos tenemos razón (lo cual es peor).»"
+  ],
+  "attention": [
+   "Atención: esta carta devuelve las críticas con intereses.",
+   "Si el rival se mira demasiado, la luna de miel pide vacaciones."
+  ],
+  "seal": "Sello de Cera y Lágrimas",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 44,
+  "slug": "044-la-pareja-perfecta",
+  "code": "CÓD. CAS. 044",
+  "exp": "EXP. Nº 044/110",
+  "title": "LA PAREJA PERFECTA",
+  "subtitle": "La Vitrina de las Redes",
+  "type": "Bestia",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": false,
+  "rare": true,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 50,
+  "bb": 12,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "INVITACIÓN DE ÚLTIMA HORA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y su pareja gana 2 de PACIENCIA,",
+     "porque el argumento era tuyo desde el principio."
+    ]
+   },
+   {
+    "name": "MORDISCO DE SOLEDAD",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y su pareja gana 2 de PACIENCIA,",
+     "porque el argumento era tuyo desde el principio."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · PERFECCIÓN EN ESCAPARATE:",
+   "lines": [
+    "Si el rival pide ayuda, esta carta le asigna la tarea",
+    "más incómoda y le da las gracias por adelantado."
+   ]
+  },
+  "quote": [
+   "«Suben fotos, sonríen, se miman.»",
+   "«Y debe de ser agotador, porque viven así las 24 horas.»"
+  ],
+  "attention": [
+   "Atención: esta carta brilla tanto que no deja ver su desayuno sin sal.",
+   "Si el rival la envidia, la pareja perfecta gana 2 de COR y una mentira más."
+  ],
+  "seal": "Bendecido Contra Mi Voluntad",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · RARA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 45,
+  "slug": "045-los-amigos-casados",
+  "code": "CÓD. CAS. 045",
+  "exp": "EXP. Nº 045/110",
+  "title": "LOS AMIGOS CASADOS",
+  "subtitle": "El Grupo de Terapia Sin Terapeuta",
+  "type": "Bestia",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 90,
+  "bb": 8,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "HORA DE LA VERDAD",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D4"
+    ],
+    "desc": [
+     "El rival queda emocionado y confundido a la vez: pierde 1 de COR",
+     "y gana una conversación de dos horas en la cama."
+    ]
+   },
+   {
+    "name": "SACRIFICIO DE MADRUGADA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "Si el rival se queja, esta carta gana +2 de BB y",
+     "lo invita a pagar la ronda siguiente."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · CENA DE LOS VIERNES:",
+   "lines": [
+    "El rival pierde 1 de COR por cada compra conjunta",
+    "que empezó con \"es una inversión\"."
+   ]
+  },
+  "quote": [
+   "«Son los únicos que entienden por qué tardas en contestar.»",
+   "«Y los únicos que te invitan a cenar a las nueve y a dormir a las ocho y media.»"
+  ],
+  "attention": [
+   "Atención: esta carta convoca a gente que planea con tres semanas de antelación.",
+   "Si el rival se queja del plan, los amigos casados le pasan la agenda."
+  ],
+  "seal": "Café y Lágrimas",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 46,
+  "slug": "046-los-amigos-solteros",
+  "code": "CÓD. CAS. 046",
+  "exp": "EXP. Nº 046/110",
+  "title": "LOS AMIGOS SOLTEROS",
+  "subtitle": "La Resistencia con Resaca",
+  "type": "Bestia",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 60,
+  "bb": 13,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "CHANTAJE EMOCIONAL",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y 2 de PACIENCIA, y todos",
+     "fingen no haber visto el mensaje."
+    ]
+   },
+   {
+    "name": "INSUFICIENCIA DE OK",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "Esta carta hace +2 de daño por cada culpa que el rival",
+     "guarde en el cajón de los platos sin lavar."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · LIBERTAD CON MALA VIDA:",
+   "lines": [
+    "Esta carta no se juega: se soporta. Si el rival la ignora,",
+    "pierde 2 de COR y cena solo."
+   ]
+  },
+  "quote": [
+   "«Salen, viajan, se acuestan tarde y no rinden cuentas.»",
+   "«Yo los envidio; ellos me envidian los fines de semana sin resaca.»"
+  ],
+  "attention": [
+   "Atención: esta carta tiene planes a las dos de la mañana y cero hierro en el corazón.",
+   "Si el rival los acompaña, vuelve con una historia que no puede contar."
+  ],
+  "seal": "Visto Bueno del Cuñado",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 47,
+  "slug": "047-la-pareja-de-amigos-que-odias",
+  "code": "CÓD. CAS. 047",
+  "exp": "EXP. Nº 047/110",
+  "title": "LA PAREJA DE AMIGOS QUE ODIAS",
+  "subtitle": "El Brunch de la Condescendencia",
+  "type": "Bestia",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 100,
+  "bb": 9,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "BOMBA DE HUMO (EN LA COCINA)",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D6"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de VOL CD 14 o queda",
+     "PENDIENTE DE DISCULPA y habla solo de su niñez."
+    ]
+   },
+   {
+    "name": "EMBARGUE EMOCIONAL",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 2 de PACIENCIA y el control remoto,",
+     "que ahora está en manos del perro."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · ESPEJO AJENO:",
+   "lines": [
+    "Si el rival usa su teléfono, esta carta gana +2 de COR",
+    "y le recuerda que hay alguien al otro lado de la mesa."
+   ]
+  },
+  "quote": [
+   "«Ella es encantadora y él es encantador. Juntos, insoportables.»",
+   "«Y siempre pagan a medias, pero nunca lo justo.»"
+  ],
+  "attention": [
+   "Atención: esta carta sonríe, pero monitoriza tu vida en pareja con lista de comprobación.",
+   "Si el rival los invita, la velada se convierte en comparecencia."
+  ],
+  "seal": "No Reclamado",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 48,
+  "slug": "048-el-es-solo-un-amigo",
+  "code": "CÓD. CAS. 048",
+  "exp": "EXP. Nº 048/110",
+  "title": "EL \"ES SOLO UN AMIGO\"",
+  "subtitle": "La Confianza con Límites",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 70,
+  "bb": 14,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "SUSPIRO DE PACIENCIA",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D12"
+    ],
+    "desc": [
+     "Si el rival se ríe, pierde 2 de COR; si no se ríe,",
+     "pierde 2 de PACIENCIA y la fe en el amor."
+    ]
+   },
+   {
+    "name": "PATADA DE LA HIPOTECA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y 2 de PACIENCIA, y todos",
+     "fingen no haber visto el mensaje."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · SOSPECHA RAZONABLE:",
+   "lines": [
+    "Si el rival menciona a su ex, esta carta gana +2 de COR",
+    "y la mesa entera pide palomitas."
+   ]
+  },
+  "quote": [
+   "«Solo hablan. Solo se ríen. Solo se escriben a las dos de la mañana.»",
+   "«Y solo falta que me lo presente como \"mi futuro ex\".»"
+  ],
+  "attention": [
+   "Atención: esta carta puede ser verdad; también puede ser el título de una tragedia.",
+   "Si el rival se ríe de ti, la confianza sube al 49%."
+  ],
+  "seal": "Aprobado por el Perro",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 49,
+  "slug": "049-el-ex",
+  "code": "CÓD. CAS. 049",
+  "exp": "EXP. Nº 049/110",
+  "title": "EL EX",
+  "subtitle": "El Fantasma con Solera",
+  "type": "Bestia",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": true,
+  "rare": true,
+  "fullArt": false,
+  "serial": 75,
+  "serialMax": 250,
+  "patience": 40,
+  "bb": 10,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "AIRE ACONDICIONADO EMOCIONAL",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de BB y 1 de COR, y descubre que",
+     "su pareja ya había comprado lo mismo por internet."
+    ]
+   },
+   {
+    "name": "SENTIMIENTO ENCONTRADO",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival pierde 1 de PACIENCIA por cada \"ya voy\" que",
+     "no llega en el plazo prometido."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · FANTASMA CON CARNET:",
+   "lines": [
+    "Cada vez que el rival dice \"no estoy enojado\", esta carta",
+    "gana 1 de COR y el ambiente baja tres grados."
+   ]
+  },
+  "quote": [
+   "«Siempre está cuando la cena va bien y siempre tiene algo que \"darse cuenta\".»",
+   "«Y un tema pendiente que él llama \"nosotros\" y ella \"una etapa\".»"
+  ],
+  "attention": [
+   "Atención: esta carta no se invoca; aparece cuando hay vino y nostalgia.",
+   "Si el rival le presta atención, la pareja actual pierde 2 de COR."
+  ],
+  "seal": "Revisado por Nadie",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · HOLOGRÁFICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 50,
+  "slug": "050-la-ex",
+  "code": "CÓD. CAS. 050",
+  "exp": "EXP. Nº 050/110",
+  "title": "LA EX",
+  "subtitle": "La Emperatriz del Quizás",
+  "type": "Bestia",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": true,
+  "rare": true,
+  "fullArt": false,
+  "serial": 112,
+  "serialMax": 250,
+  "patience": 80,
+  "bb": 15,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "CENA FRÍA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D4"
+    ],
+    "desc": [
+     "El rival pierde 2 de COR y la sombra de una duda",
+     "que le durará hasta el próximo aniversario."
+    ]
+   },
+   {
+    "name": "ANILLO DE HIERRO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "Si el rival dice \"tú decide\", esta carta le devuelve",
+     "la decisión y la culpa a partes iguales."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · MEMORIA DORADA:",
+   "lines": [
+    "El rival debe superar una salvación de SAB CD 14 o queda",
+    "CONVENCIDO DE QUE LA LISTA SE HACE SOLA."
+   ]
+  },
+  "quote": [
+   "«No viene a recuperarte. Viene a ver si te perdías.»",
+   "«Y a recordarte que \"siempre fue complicado\".»"
+  ],
+  "attention": [
+   "Atención: esta carta aparece con la ropa de antes y la memoria hacia atrás.",
+   "Si el rival la compara contigo, tú ganas la pelea sin hacer nada."
+  ],
+  "seal": "Cobrado en Brunch",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · HOLOGRÁFICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 51,
+  "slug": "051-el-whatsapp-visto",
+  "code": "CÓD. CAS. 051",
+  "exp": "EXP. Nº 051/110",
+  "title": "EL WHATSAPP VISTO",
+  "subtitle": "El Ojo que Todo lo Ve",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 50,
+  "bb": 11,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "DISCURSO DE SOBREMESA",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de VOL CD 12 o queda",
+     "CONVENCIDO DE QUE ESTO ES AMOR."
+    ]
+   },
+   {
+    "name": "ÚLTIMA PALABRA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 2 de BB y su pareja pierde 1 de COR;",
+     "los dos culpan al banco y quedan en paz (por ahora)."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · ACUSE DE RECIBO:",
+   "lines": [
+    "Una vez por turno, si el rival sonríe, esta carta le quita",
+    "1 de PACIENCIA y le devuelve la sonrisa con intereses."
+   ]
+  },
+  "quote": [
+   "«Le escribí \"hola\" y me lo vio a las 23:47.»",
+   "«Ahora mismo son las 23:51 y ya he perdido la vida.»"
+  ],
+  "attention": [
+   "Atención: el visto es la única prueba de que el amor existe y de que no.",
+   "Si el rival tiene el teléfono en la mano, el visto vale doble."
+  ],
+  "seal": "Avalado por la Abuela",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 52,
+  "slug": "052-la-ubicacion-compartida",
+  "code": "CÓD. CAS. 052",
+  "exp": "EXP. Nº 052/110",
+  "title": "LA UBICACIÓN COMPARTIDA",
+  "subtitle": "El Afecto con GPS",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 90,
+  "bb": 16,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "TIRÓN DE MANTA",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D6"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de SAB CD 13 o queda",
+     "convencido de que tiene razón y peor para todos."
+    ]
+   },
+   {
+    "name": "DINAMITA EMOCIONAL",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "Si el rival se ríe, pierde 2 de COR; si no se ríe,",
+     "pierde 2 de PACIENCIA y la fe en el amor."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · CONTROL PARENTAL:",
+   "lines": [
+    "Si el rival la critica, esta carta le devuelve la crítica",
+    "con un detalle que él creía olvidado."
+   ]
+  },
+  "quote": [
+   "«No es que no confíe: es que me gusta saber que estás \"a salvo\".»",
+   "«Especialmente los viernes, según el historial de ubicación.»"
+  ],
+  "attention": [
+   "Atención: esta carta convierte la confianza en datos de geolocalización.",
+   "Si el rival apaga la ubicación, el miedo ya está en el mapa."
+  ],
+  "seal": "Pendiente de Disculpa",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 53,
+  "slug": "053-el-instagram-de-la-pareja",
+  "code": "CÓD. CAS. 053",
+  "exp": "EXP. Nº 053/110",
+  "title": "EL INSTAGRAM DE LA PAREJA",
+  "subtitle": "La Felicidad en Curso",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 60,
+  "bb": 12,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "PUNCHLINE DE CUÑADO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 2 de PACIENCIA y el control remoto,",
+     "que ahora está en manos del perro."
+    ]
+   },
+   {
+    "name": "ACUERDO DE SILENCIO",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de AGI CD 13 o llega tarde",
+     "a la cena y con la excusa del tráfico."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · PUBLICACIÓN CURADA:",
+   "lines": [
+    "Si el rival se disculpa, esta carta gana +2 de BB",
+    "y le cobra la cena del viernes."
+   ]
+  },
+  "quote": [
+   "«Subimos fotos de la cena ideal, del viaje ideal, de la pareja ideal.»",
+   "«Y luego discutimos quién saca al perro, como los humanos normales.»"
+  ],
+  "attention": [
+   "Atención: esta carta convierte cada momento en una producción y cada beso en un post.",
+   "Si el rival excluye el post de su pareja, la crisis ya es pública."
+  ],
+  "seal": "Aprobado con Reservas",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 54,
+  "slug": "054-la-foto-de-la-boda",
+  "code": "CÓD. CAS. 054",
+  "exp": "EXP. Nº 054/110",
+  "title": "LA FOTO DE LA BODA",
+  "subtitle": "El Marco de la Promesa",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 100,
+  "bb": 8,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "DEBATE DE PRESUPUESTO",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de PACIENCIA y 1 de COR por cada plato",
+     "que lavó su pareja mientras él miraba el teléfono."
+    ]
+   },
+   {
+    "name": "CHISME DE PASILLO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 2 de PACIENCIA y 1 de COR, y explica su vida",
+     "a un desconocido en la barra del bar."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · RETRATO A LARGO PLAZO:",
+   "lines": [
+    "Una vez por turno, esta carta puede cancelar una salida",
+    "del rival y sustituirla por \"cena en casa\"."
+   ]
+  },
+  "quote": [
+   "«Está en el pasillo: enormes, guapísimos, prometiendo lo mismo que hoy a gritos.»",
+   "«Ella dice \"qué felices\"; yo digo \"qué jóvenes\".»"
+  ],
+  "attention": [
+   "Atención: esta carta enmarca el amor para que no se escape cuando hay visitas.",
+   "Si el rival la mira en silencio, la discusión ha mutado."
+  ],
+  "seal": "Archivado en la Nevera",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 55,
+  "slug": "055-el-filtro",
+  "code": "CÓD. CAS. 055",
+  "exp": "EXP. Nº 055/110",
+  "title": "EL FILTRO",
+  "subtitle": "El Retoque de Dios",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 70,
+  "bb": 13,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "REGLAMENTO DE LA CASA",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D4"
+    ],
+    "desc": [
+     "El rival pierde 2 de BB y su pareja pierde 1 de COR;",
+     "los dos culpan al banco y quedan en paz (por ahora)."
+    ]
+   },
+   {
+    "name": "OJO MORADO EMOCIONAL",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de CAR CD 15 o queda",
+     "invitado a comer con la familia política el domingo."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · BELLEZA PROVISIONAL:",
+   "lines": [
+    "Si el rival discute, esta carta gana +1 de COR por cada",
+    "\"ya te lo dije\" que se diga en la mesa."
+   ]
+  },
+  "quote": [
+   "«Ella dice que así es más natural. Yo digo que a mí me quitas años.»",
+   "«Y el filtro me ha dejado una cara que ni mi madre reconoce.»"
+  ],
+  "attention": [
+   "Atención: esta carta embellece la superficie y esconde el cadáver.",
+   "Si el rival lo usa en la cena de empresa, la mentira va en HD."
+  ],
+  "seal": "Sin Devolución",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 56,
+  "slug": "056-la-despedida-de-soltero",
+  "code": "CÓD. CAS. 056",
+  "exp": "EXP. Nº 056/110",
+  "title": "LA DESPEDIDA DE SOLTERO",
+  "subtitle": "El Último Adiós a la Juventud",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 40,
+  "bb": 9,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "PÉRDIDA DE CARTERA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D10"
+    ],
+    "desc": [
+     "Si el rival intenta cambiar de tema, esta carta lo persigue",
+     "hasta la cocina y le recuerda lo de hace siete años."
+    ]
+   },
+   {
+    "name": "TREGUA DE AÑO NUEVO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 2 de COR y la sombra de una duda",
+     "que le durará hasta el próximo aniversario."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · LICENCIA EXPIRADA:",
+   "lines": [
+    "El rival debe superar una salvación de VOL CD 13 o queda",
+    "OBLIGADO A PEDIR PERDÓN SIN RECORDAR POR QUÉ."
+   ]
+  },
+  "quote": [
+   "«Los amigos insisten en que \"será inolvidable\".»",
+   "«Y tanto: mi pareja quiere ver las fotos y tiene memoria fotográfica.»"
+  ],
+  "attention": [
+   "Atención: esta carta convoca licencias falsas, aportes insuficientes y una resaca hasta el martes.",
+   "Si el rival se queda hasta el final, tendrá que explicar el final."
+  ],
+  "seal": "Aprobado por la Mesa",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 57,
+  "slug": "057-la-despedida-de-soltera",
+  "code": "CÓD. CAS. 057",
+  "exp": "EXP. Nº 057/110",
+  "title": "LA DESPEDIDA DE SOLTERA",
+  "subtitle": "El Último Baile Sin Permiso",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 80,
+  "bb": 14,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "GOLPE DE REALIDAD",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D6"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de CAR CD 15 o queda",
+     "invitado a comer con la familia política el domingo."
+    ]
+   },
+   {
+    "name": "PÉRDIDA DE LA RAZÓN",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y 2 de PACIENCIA, y la mesa entera",
+     "se queda en silencio hasta que alguien pide la cuenta."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · NOCHE SIN CRÉDITO:",
+   "lines": [
+    "Mientras el rival esté en el sofá, esta carta no recibe",
+    "daño y el sofá tampoco."
+   ]
+  },
+  "quote": [
+   "«Ellas dicen que es tradición, que se quieren, que no pasa nada.»",
+   "«Yo digo que el alcohol no ayuda a distinguir un amigo de una tentación.»"
+  ],
+  "attention": [
+   "Atención: esta carta tiene densidad de pista de baile y gravedad de mañana siguiente.",
+   "Si el rival paga la última ronda, la fiesta ya no es tuya."
+  ],
+  "seal": "Sello de la Suegra",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 58,
+  "slug": "058-el-viaje-con-los-chicos",
+  "code": "CÓD. CAS. 058",
+  "exp": "EXP. Nº 058/110",
+  "title": "EL VIAJE CON LOS CHICOS",
+  "subtitle": "La Excursión con Permiso",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 50,
+  "bb": 10,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "SILENCIO ADMINISTRATIVO",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 2 de COR y la razón; la suegra gana",
+     "una silla extra en la mesa del domingo."
+    ]
+   },
+   {
+    "name": "TERAPIA INVOLUNTARIA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de CON CD 14 o queda",
+     "resoplante durante tres turnos y una sobremesa."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · EXCURSIÓN FISCALIZADA:",
+   "lines": [
+    "Esta carta ignora las excusas del rival y ataca otra vez",
+    "si la excusa es \"no me avisaste\"."
+   ]
+  },
+  "quote": [
+   "«Es \"de chicos\": pesca, cerveza y un grupo de WhatsApp que no para.»",
+   "«Y en casa alguien repite \"que disfrute\" con la misma cara de siempre.»"
+  ],
+  "attention": [
+   "Atención: esta carta se paga en efectivo y se responde con intereses.",
+   "Si el rival manda una foto pescando, la suegra ya sabe dónde está."
+  ],
+  "seal": "Tres Veces Prometido",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 59,
+  "slug": "059-la-luna-de-miel",
+  "code": "CÓD. CAS. 059",
+  "exp": "EXP. Nº 059/110",
+  "title": "LA LUNA DE MIEL",
+  "subtitle": "El Paraíso con Sobrecargo",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 90,
+  "bb": 15,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "LUZ DE NEVERA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "Si el rival intenta huir al trabajo, esta carta le manda",
+     "un audio de seis minutos y otro de siete."
+    ]
+   },
+   {
+    "name": "ABRAZO DE OSO (FALSO)",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "Si el rival intenta huir al trabajo, esta carta le manda",
+     "un audio de seis minutos y otro de siete."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · PARAÍSO TRIBUTARIO:",
+   "lines": [
+    "Si el rival propone \"hablar como adultos\", esta carta",
+    "le recuerda que el adulto que lava los platos es él."
+   ]
+  },
+  "quote": [
+   "«Una semana de playa, espaguetis y horas de vuelo para descubrir cómo se ronca.»",
+   "«Y cuánto tarda en pedir toalla limpia.»"
+  ],
+  "attention": [
+   "Atención: esta carta promete romance y entrega un catálogo de defectos nuevos.",
+   "Si el rival se quema, se acabó la iglesia de la playa."
+  ],
+  "seal": "Firmado con Bolígrafo Ajeno",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 60,
+  "slug": "060-el-fin-de-semana-en-el-pueblo",
+  "code": "CÓD. CAS. 060",
+  "exp": "EXP. Nº 060/110",
+  "title": "EL FIN DE SEMANA EN EL PUEBLO",
+  "subtitle": "La Visita a la Familia Política",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 60,
+  "bb": 11,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "BESO DE BUENAS NOCHES (RÁPIDO)",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D4"
+    ],
+    "desc": [
+     "Esta carta hace +2 de daño por cada culpa que el rival",
+     "guarde en el cajón de los platos sin lavar."
+    ]
+   },
+   {
+    "name": "CUPIDO CON PORRA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de SAB CD 13 o queda",
+     "convencido de que tiene razón y peor para todos."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · DESCANSO OBLIGATORIO:",
+   "lines": [
+    "Al final de cada turno, esta carta roba 1 ficha de BB al rival",
+    "y la guarda en una cuenta que no piensa compartir."
+   ]
+  },
+  "quote": [
+   "«Vamos a \"descansar\" a casa de sus padres.»",
+   "«Seis comidas, doce opiniones, cuarenta primos y una cama con la suegra.»"
+  ],
+  "attention": [
+   "Atención: esta carta se llama vacaciones, pero viene con turnos de cocina y audiencia.",
+   "Si el rival pregunta \"¿cuándo volvemos?\", la respuesta es \"tú únete a la mesa\"."
+  ],
+  "seal": "Firmado bajo Presión",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 61,
+  "slug": "061-la-navidad",
+  "code": "CÓD. CAS. 061",
+  "exp": "EXP. Nº 061/110",
+  "title": "LA NAVIDAD",
+  "subtitle": "La Guerra de las Dos Familias",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 100,
+  "bb": 16,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "FOTO SIN FILTRO",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival queda FICHADO: cada vez que opine, todos",
+     "lo miran como a un vendedor de seguros."
+    ]
+   },
+   {
+    "name": "FOTO QUE NO SALIÓ",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival queda emocionado y confundido a la vez: pierde 1 de COR",
+     "y gana una conversación de dos horas en la cama."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · ARMISTICIO NUCLEAR:",
+   "lines": [
+    "El rival pierde 1 de PACIENCIA por cada tarea que",
+    "terminó y nadie notó."
+   ]
+  },
+  "quote": [
+   "«La Navidad es el amor de dos familias peleando por la misma fecha.»",
+   "«Y por quién sirve primero la cena.»"
+  ],
+  "attention": [
+   "Atención: esta carta tiene dos árboles, dos comidas y ninguna sobremesa sin heridos.",
+   "Si el rival propone \"cenar el 24 y el 25\", la mesa ya está en trance."
+  ],
+  "seal": "Revisado en la Sobremesa",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 62,
+  "slug": "062-la-nochebuena",
+  "code": "CÓD. CAS. 062",
+  "exp": "EXP. Nº 062/110",
+  "title": "LA NOCHEBUENA",
+  "subtitle": "La Microguerra de los Turrones",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 70,
+  "bb": 12,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "VISTO A LAS 23:47",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D6"
+    ],
+    "desc": [
+     "Si el rival dice \"tú decide\", esta carta le devuelve",
+     "la decisión y la culpa a partes iguales."
+    ]
+   },
+   {
+    "name": "PALABRA DE SUEGRA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival queda VOLADO: todos sus consejos son ignorados",
+     "y su silla, relegada al garaje."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · CENA DE ESTADO:",
+   "lines": [
+    "Si el rival propone plan con sus amigos, esta carta",
+    "le recuerda su compromiso con la mesa familiar."
+   ]
+  },
+  "quote": [
+   "«Una mesa, dos bandos y una abuela que reparte bandejas como armas.»",
+   "«Y un cuñado que siempre sabe de política y nunca de nada.»"
+  ],
+  "attention": [
+   "Atención: esta carta divide a la familia en \"los nuestros\" y \"ellos\".",
+   "Si el rival sirve el primer plato, empieza la ocupación territorial."
+  ],
+  "seal": "Sello de Segunda Mano",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 63,
+  "slug": "063-el-cumpleanos-de-la-suegra",
+  "code": "CÓD. CAS. 063",
+  "exp": "EXP. Nº 063/110",
+  "title": "EL CUMPLEAÑOS DE LA SUEGRA",
+  "subtitle": "La Prueba del Regalo",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 40,
+  "bb": 8,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "ABRAZO QUE AHOGA",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival queda congelado: no puede usar su ataque más fuerte",
+     "en el siguiente turno ni la excusa de \"no me avisaste\"."
+    ]
+   },
+   {
+    "name": "CUENTA DE LA LUZ",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival queda FICHADO: cada vez que opine, todos",
+     "lo miran como a un vendedor de seguros."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · EXAMEN SIN CONVOCATORIA:",
+   "lines": [
+    "Si el rival dice \"ya voy\", esta carta le quita 1 de PACIENCIA",
+    "y se queda mirando la puerta."
+   ]
+  },
+  "quote": [
+   "«Su cumpleaños dura tres días y el regalo nunca es suficiente.»",
+   "«Y si le gusta, lo dice con la misma cara con la que no le gusta.»"
+  ],
+  "attention": [
+   "Atención: esta carta es un examen con jurado y sin temario.",
+   "Si el rival llega tarde, la tarta se convierte en acusación."
+  ],
+  "seal": "Pagado con Dolor",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 64,
+  "slug": "064-el-amigo-invisible",
+  "code": "CÓD. CAS. 064",
+  "exp": "EXP. Nº 064/110",
+  "title": "EL AMIGO INVISIBLE",
+  "subtitle": "La Ruleta del Regalo Malo",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 80,
+  "bb": 13,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "DRAMA DE DOMINGO",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 2 de PACIENCIA y 1 de COR, y explica su vida",
+     "a un desconocido en la barra del bar."
+    ]
+   },
+   {
+    "name": "CITA EN EL SOFÁ",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival pierde 1 de PACIENCIA y 1 de COR por cada plato",
+     "que lavó su pareja mientras él miraba el teléfono."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · AMISTAD ALEATORIA:",
+   "lines": [
+    "Si el rival intenta irse a dormir sin hablar, esta carta",
+    "lo sigue hasta la cama y apaga la luz a propósito."
+   ]
+  },
+  "quote": [
+   "«Compré al azar, recibí al azar y sonreí al azar.»",
+   "«Y la cara de mi pareja cuando abrió el suyo también fue un random.»"
+  ],
+  "attention": [
+   "Atención: esta carta reparte regalos que nadie pedía y todos fingen querer.",
+   "Si el rival compra un libro autoeditado, el grupo genera criminales."
+  ],
+  "seal": "Pagado a Plazos",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 65,
+  "slug": "065-el-brunch-del-domingo",
+  "code": "CÓD. CAS. 065",
+  "exp": "EXP. Nº 065/110",
+  "title": "EL BRUNCH DEL DOMINGO",
+  "subtitle": "El Rito de los 18 Dólares",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 50,
+  "bb": 9,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "PREGUNTA CARGADA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D4"
+    ],
+    "desc": [
+     "El rival pierde 2 de BB y 1 de COR, y su pareja se entera",
+     "de que había una oferta que no pensaba contarle."
+    ]
+   },
+   {
+    "name": "GOLPE DE REALIDAD",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de VOL CD 14 o queda",
+     "PENDIENTE DE DISCULPA y habla solo de su niñez."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · DERECHO AL DOMINGO:",
+   "lines": [
+    "Una vez por turno, esta carta puede traer a la suegra",
+    "a la mesa: el rival pierde 2 de COR y una silla."
+   ]
+  },
+  "quote": [
+   "«Ella quiere brunch; yo quiero dormir.»",
+   "«Y el café cuesta cuatro veces más por el derecho a no lavar los platos.»"
+  ],
+  "attention": [
+   "Atención: esta carta convierte el domingo en una reunión social con aventura incluida.",
+   "Si el rival pide el menú sin gluten, el fin de semana ya tiene hobby."
+  ],
+  "seal": "Sujeto a Cambios",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 66,
+  "slug": "066-la-barbacoa",
+  "code": "CÓD. CAS. 066",
+  "exp": "EXP. Nº 066/110",
+  "title": "LA BARBACOA",
+  "subtitle": "El Trono del Fuego",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 90,
+  "bb": 14,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "MANDATO DE PASILLO",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de CON CD 14 o queda",
+     "resoplante durante tres turnos y una sobremesa."
+    ]
+   },
+   {
+    "name": "GRITO EN LA COCINA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "Si el rival contesta el mensaje, esta carta hace el doble de daño",
+     "y le quita la cena del viernes."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · FUEGO SAGRADO:",
+   "lines": [
+    "Si el rival se queda callado, esta carta le gana 1 de COR",
+    "y le pregunta \"¿te pasa algo?\" con toda tranquilidad."
+   ]
+  },
+  "quote": [
+   "«Nadie toca mis hierros, nadie mira mis brasas y nadie entiende mis tiempos.»",
+   "«Y si queda poco hecho, la culpa es del viento, no del arte.»"
+  ],
+  "attention": [
+   "Atención: esta carta convierte el patio en un campo de batalla de opiniones y chorizos.",
+   "Si el rival usa salsa, viola un tratado internacional."
+  ],
+  "seal": "Secreto de Familia",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 67,
+  "slug": "067-la-sobremesa",
+  "code": "CÓD. CAS. 067",
+  "exp": "EXP. Nº 067/110",
+  "title": "LA SOBREMESA",
+  "subtitle": "La Prórroga de la Existencia",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 60,
+  "bb": 10,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "TURNO DE CONDUCIR (CON DISCUSIÓN)",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D6"
+    ],
+    "desc": [
+     "Si el rival se queja, esta carta gana +2 de BB y",
+     "lo invita a pagar la ronda siguiente."
+    ]
+   },
+   {
+    "name": "PÁNICO AL WHATSAPP",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival queda congelado: no puede usar su ataque más fuerte",
+     "en el siguiente turno ni la excusa de \"no me avisaste\"."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · TIEMPO NO LINEAL:",
+   "lines": [
+    "Si el rival llega tarde, esta carta gana +1 de daño por cada",
+    "minuto que él llama \"casi\"."
+   ]
+  },
+  "quote": [
+   "«Se termina de comer y empieza lo peor: la gente se queda y habla.»",
+   "«Y habla. Y habla.»"
+  ],
+  "attention": [
+   "Atención: esta carta convierte una cena en una sesión parlamentaria sin hora de cierre.",
+   "Si el rival saca el mate, la sobremesa se transforma en eternidad."
+  ],
+  "seal": "Sello de Cera y Lágrimas",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 68,
+  "slug": "068-el-mate",
+  "code": "CÓD. CAS. 068",
+  "exp": "EXP. Nº 068/110",
+  "title": "EL MATE",
+  "subtitle": "El Oráculo en Calabaza",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 100,
+  "bb": 15,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "ESPEJO RETROVISOR",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival queda VOLADO: todos sus consejos son ignorados",
+     "y su silla, relegada al garaje."
+    ]
+   },
+   {
+    "name": "ELECCIÓN DE RESTAURANTE",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "Si el rival intenta cambiar de tema, esta carta lo persigue",
+     "hasta la cocina y le recuerda lo de hace siete años."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · RITUAL COMPARTIDO:",
+   "lines": [
+    "Esta carta no puede ser ignorada: si el rival no la mira,",
+    "pierde 1 de COR y su pareja le pregunta por qué."
+   ]
+  },
+  "quote": [
+   "«Se pasa de mano en mano y cada uno bebe a su ritmo; el termo es la única ley.»",
+   "«Y si a la suegra le sale mal, se oye en tres provincias.»"
+  ],
+  "attention": [
+   "Atención: esta carta se comparte con todos menos con la culpa.",
+   "Si el rival no le da a la bombilla, la amistad ya se quebró."
+  ],
+  "seal": "Bendecido Contra Mi Voluntad",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 69,
+  "slug": "069-el-solo-una-cerveza",
+  "code": "CÓD. CAS. 069",
+  "exp": "EXP. Nº 069/110",
+  "title": "EL \"SOLO UNA CERVEZA\"",
+  "subtitle": "La Mentira de los Cinco Vasos",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 70,
+  "bb": 11,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "CULPA PROGRAMADA",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de PACIENCIA por cada \"ya voy\" que",
+     "no llega en el plazo prometido."
+    ]
+   },
+   {
+    "name": "BOMBA DE HUMO",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de BB y 1 de COR, y descubre que",
+     "su pareja ya había comprado lo mismo por internet."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · MULTIPLICACIÓN ETÍLICA:",
+   "lines": [
+    "Esta carta gana +1 de daño por cada vez que el rival",
+    "dice \"tú decide\" y luego rechaza la decisión."
+   ]
+  },
+  "quote": [
+   "«Solo una: la que abre la puerta.»",
+   "«Y la segunda, la tercera y la que te hace escribir a las tres de la mañana.»"
+  ],
+  "attention": [
+   "Atención: esta carta multiplica las rondas y las disculpas.",
+   "Si el rival dice \"esta es la última\", las luces del bar ya se apagaron."
+  ],
+  "seal": "Café y Lágrimas",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 70,
+  "slug": "070-el-vino-de-la-discordia",
+  "code": "CÓD. CAS. 070",
+  "exp": "EXP. Nº 070/110",
+  "title": "EL VINO DE LA DISCORDIA",
+  "subtitle": "El Brindis que Nadie Abre",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 40,
+  "bb": 16,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "LISTA DE AGRAVIOS",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D4"
+    ],
+    "desc": [
+     "Si el rival contesta el mensaje, esta carta hace el doble de daño",
+     "y le quita la cena del viernes."
+    ]
+   },
+   {
+    "name": "VÓMITO DE VERDAD",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de PER CD 14 o queda",
+     "ENCARGADO DE LA CENA, SIN VOTO NI REMEDIO."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · DIPLOMACIA ETÍLICA:",
+   "lines": [
+    "Esta carta puede repetir el ataque del rival, pero con",
+    "peor intención y mejor memoria."
+   ]
+  },
+  "quote": [
+   "«Hay una botella guardada para la ocasión perfecta.»",
+   "«La ocasión perfecta eres tú, cuando se te ocurre decir \"cariño, ¿hablamos?\".»"
+  ],
+  "attention": [
+   "Atención: esta carta se descorcha antes de la respuesta correcta.",
+   "Si el rival sirve la copa llena, la conversación va a ser larga."
+  ],
+  "seal": "Visto Bueno del Cuñado",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 71,
+  "slug": "071-el-vuelvo-en-5",
+  "code": "CÓD. CAS. 071",
+  "exp": "EXP. Nº 071/110",
+  "title": "EL \"VUELVO EN 5\"",
+  "subtitle": "La Microhuida",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 80,
+  "bb": 12,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "TURNO DE LIMPIEZA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de AGI CD 13 o llega tarde",
+     "a la cena y con la excusa del tráfico."
+    ]
+   },
+   {
+    "name": "DEJADEZ ESTRATÉGICA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 2 de BB y 1 de COR, y su pareja se entera",
+     "de que había una oferta que no pensaba contarle."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · RETORNO PROGRESIVO:",
+   "lines": [
+    "Si el rival intenta cocinar, esta carta convoca a la suegra",
+    "y el rival pierde 2 de COR y el apetito."
+   ]
+  },
+  "quote": [
+   "«Me voy cinco minutos a tomar aire.»",
+   "«Y vuelvo cuando el aire ya ha cambiado de país.»"
+  ],
+  "attention": [
+   "Atención: esta carta convierte una vuelta en una desaparición temporal.",
+   "Si el rival te llama, tu coartada suena a aspiradora."
+  ],
+  "seal": "No Reclamado",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 72,
+  "slug": "072-el-futbol",
+  "code": "CÓD. CAS. 072",
+  "exp": "EXP. Nº 072/110",
+  "title": "EL FÚTBOL",
+  "subtitle": "La Segunda Religión",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 50,
+  "bb": 8,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "PLAN DE VACACIONES",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D6"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de PER CD 14 o queda",
+     "ENCARGADO DE LA CENA, SIN VOTO NI REMEDIO."
+    ]
+   },
+   {
+    "name": "CARTA FUERA DE HORA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 2 de COR y la razón; la suegra gana",
+     "una silla extra en la mesa del domingo."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · FE SIN INTERPRETACIÓN:",
+   "lines": [
+    "Al final del turno, si el rival sigue de pie, esta carta",
+    "le pregunta \"¿y vas a hacer algo o qué?\"."
+   ]
+  },
+  "quote": [
+   "«No se discute. Se cree.»",
+   "«Y el domingo a la noche se juzga a los herejes.»"
+  ],
+  "attention": [
+   "Atención: esta carta tiene horarios litúrgicos y no admite planificación de pareja.",
+   "Si el rival pregunta \"¿realmente ves todo el partido?\", ya cometió sacrilegio."
+  ],
+  "seal": "Aprobado por el Perro",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 73,
+  "slug": "073-el-gimnasio-de-enero",
+  "code": "CÓD. CAS. 073",
+  "exp": "EXP. Nº 073/110",
+  "title": "EL GIMNASIO DE ENERO",
+  "subtitle": "La Promesa con Cinta Métrica",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 90,
+  "bb": 13,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "REVERSO DE LA ALIANZA",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y 2 de PACIENCIA, y la mesa entera",
+     "se queda en silencio hasta que alguien pide la cuenta."
+    ]
+   },
+   {
+    "name": "TACO DE LA ABUELA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de VOL CD 12 o queda",
+     "CONVENCIDO DE QUE ESTO ES AMOR."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · MOTIVACIÓN ESTACIONAL:",
+   "lines": [
+    "Si el rival dice \"estoy bien\", esta carta le quita 2 de COR",
+    "y explica todo lo que le pasa delante de todos."
+   ]
+  },
+  "quote": [
+   "«Este año sí. Este año lo cambiamos todo.»",
+   "«Especialmente la cuota mensual y la hora de cancelarla, que se olvida en febrero.»"
+  ],
+  "attention": [
+   "Atención: esta carta brilla en enero y sigue cobrando en junio.",
+   "Si el rival dice \"mañana empiezo\", la cuota ya está pagada."
+  ],
+  "seal": "Revisado por Nadie",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 74,
+  "slug": "074-la-dieta",
+  "code": "CÓD. CAS. 074",
+  "exp": "EXP. Nº 074/110",
+  "title": "LA DIETA",
+  "subtitle": "El Suplicio de la Ensalada",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 60,
+  "bb": 9,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "MIRADA QUE CONGELA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y su pareja gana 2 de PACIENCIA,",
+     "porque el argumento era tuyo desde el principio."
+    ]
+   },
+   {
+    "name": "MIRADA DE TRIBUNAL",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y su pareja gana 2 de PACIENCIA,",
+     "porque el argumento era tuyo desde el principio."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · RESTRICCIÓN CALÓRICA:",
+   "lines": [
+    "Si el rival pide ayuda, esta carta le asigna la tarea",
+    "más incómoda y le da las gracias por adelantado."
+   ]
+  },
+  "quote": [
+   "«Ella come una hoja de lechuga y se siente santa.»",
+   "«Yo como lo mismo y a las dos horas estoy asaltando la heladera.»"
+  ],
+  "attention": [
+   "Atención: esta carta convierte la cena en un juicio nutricional.",
+   "Si el rival pide postre, tiene que fingir que no lo ve."
+  ],
+  "seal": "Cobrado en Brunch",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 75,
+  "slug": "075-la-freidora-de-aire",
+  "code": "CÓD. CAS. 075",
+  "exp": "EXP. Nº 075/110",
+  "title": "LA FREIDORA DE AIRE",
+  "subtitle": "La Revolución Sin Aceite",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 100,
+  "bb": 14,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "SERMONCITO EXPRESS",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D4"
+    ],
+    "desc": [
+     "El rival queda emocionado y confundido a la vez: pierde 1 de COR",
+     "y gana una conversación de dos horas en la cama."
+    ]
+   },
+   {
+    "name": "SUEGRA DE FRANQUICIA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "Si el rival se queja, esta carta gana +2 de BB y",
+     "lo invita a pagar la ronda siguiente."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · EVANGELIO CULINARIO:",
+   "lines": [
+    "El rival pierde 1 de COR por cada compra conjunta",
+    "que empezó con \"es una inversión\"."
+   ]
+  },
+  "quote": [
+   "«Compramos una máquina que promete freír sin culpa.»",
+   "«Y ahora hablamos de ella como de un familiar que no paga alquiler.»"
+  ],
+  "attention": [
+   "Atención: esta carta vuelve a tu pareja chef por podcast.",
+   "Si el rival la usa sin precalentar, la cocina se declara en desastre."
+  ],
+  "seal": "Avalado por la Abuela",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 76,
+  "slug": "076-el-robot-aspirador",
+  "code": "CÓD. CAS. 076",
+  "exp": "EXP. Nº 076/110",
+  "title": "EL ROBOT ASPIRADOR",
+  "subtitle": "El Pequeño Dictador del Suelo",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 70,
+  "bb": 10,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "TERAPIA DE CHOQUE",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y 2 de PACIENCIA, y todos",
+     "fingen no haber visto el mensaje."
+    ]
+   },
+   {
+    "name": "SENTENCIA DE SOBREMESA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "Esta carta hace +2 de daño por cada culpa que el rival",
+     "guarde en el cajón de los platos sin lavar."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · VIGILANCIA DOMÉSTICA:",
+   "lines": [
+    "Esta carta no se juega: se soporta. Si el rival la ignora,",
+    "pierde 2 de COR y cena solo."
+   ]
+  },
+  "quote": [
+   "«Se llama \"el robot\" y tiene más vida social que nosotros.»",
+   "«Y si se atasca, la culpa es de alguien que dejó un cable.»"
+  ],
+  "attention": [
+   "Atención: esta carta recorre la casa y delata cada desorden.",
+   "Si el rival lo apaga, el robot se cobra en golpes contra la pared."
+  ],
+  "seal": "Pendiente de Disculpa",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 77,
+  "slug": "077-la-smart-tv",
+  "code": "CÓD. CAS. 077",
+  "exp": "EXP. Nº 077/110",
+  "title": "LA SMART TV",
+  "subtitle": "El Oráculo con Cuatro Controles",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 40,
+  "bb": 15,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "ABRAZO DE BUENOS DÍAS (FALSO)",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D6"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de VOL CD 14 o queda",
+     "PENDIENTE DE DISCULPA y habla solo de su niñez."
+    ]
+   },
+   {
+    "name": "JUICIO FINAL",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 2 de PACIENCIA y el control remoto,",
+     "que ahora está en manos del perro."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · TECNOLOGÍA DEL PERDÓN:",
+   "lines": [
+    "Si el rival usa su teléfono, esta carta gana +2 de COR",
+    "y le recuerda que hay alguien al otro lado de la mesa."
+   ]
+  },
+  "quote": [
+   "«Nunca tiene la aplicación que buscas y nunca sabes qué entrada es.»",
+   "«Y cuando encuentras la película, aparece el aviso de actualización.»"
+  ],
+  "attention": [
+   "Atención: esta carta promete entretenimiento y entrega una pantalla negra.",
+   "Si el rival queda con un mando, el otro queda con la culpa."
+  ],
+  "seal": "Aprobado con Reservas",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 78,
+  "slug": "078-la-serie",
+  "code": "CÓD. CAS. 078",
+  "exp": "EXP. Nº 078/110",
+  "title": "LA SERIE",
+  "subtitle": "El Capítulo que Nunca Se Acaba",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 80,
+  "bb": 11,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "NOTIFICACIÓN DE WHATSAPP",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D12"
+    ],
+    "desc": [
+     "Si el rival se ríe, pierde 2 de COR; si no se ríe,",
+     "pierde 2 de PACIENCIA y la fe en el amor."
+    ]
+   },
+   {
+    "name": "RESACA DE PALABRAS",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y 2 de PACIENCIA, y todos",
+     "fingen no haber visto el mensaje."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · AUTOCONTROL SERIALIZADO:",
+   "lines": [
+    "Si el rival menciona a su ex, esta carta gana +2 de COR",
+    "y la mesa entera pide palomitas."
+   ]
+  },
+  "quote": [
+   "«\"Vemos solo un capítulo\".»",
+   "«Y luego son las tres de la mañana y el perro pide salir por primera vez.»"
+  ],
+  "attention": [
+   "Atención: esta carta convierte la noche en una condena cómoda.",
+   "Si el rival se duerme primero, el capítulo se repite y la culpa es tuya."
+  ],
+  "seal": "Archivado en la Nevera",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 79,
+  "slug": "079-el-spoiler",
+  "code": "CÓD. CAS. 079",
+  "exp": "EXP. Nº 079/110",
+  "title": "EL SPOILER",
+  "subtitle": "El Final Sin Permiso",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 50,
+  "bb": 16,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "CONSEJO NO SOLICITADO",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de BB y 1 de COR, y descubre que",
+     "su pareja ya había comprado lo mismo por internet."
+    ]
+   },
+   {
+    "name": "PANTALLA NEGRA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival pierde 1 de PACIENCIA por cada \"ya voy\" que",
+     "no llega en el plazo prometido."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · FIN DE TEMPORADA:",
+   "lines": [
+    "Cada vez que el rival dice \"no estoy enojado\", esta carta",
+    "gana 1 de COR y el ambiente baja tres grados."
+   ]
+  },
+  "quote": [
+   "«Me dice que él muere.»",
+   "«Y que ella se va, y que el malo era el padre. Gracias, amor.»"
+  ],
+  "attention": [
+   "Atención: esta carta arruina la única trama que nos quedaba.",
+   "Si el rival lo anuncia con emoción, la mesa pide tribunales."
+  ],
+  "seal": "Sin Devolución",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 80,
+  "slug": "080-el-terapeuta-de-pareja",
+  "code": "CÓD. CAS. 080",
+  "exp": "EXP. Nº 080/110",
+  "title": "EL TERAPEUTA DE PAREJA",
+  "subtitle": "El Búho que Todo lo Ve",
+  "type": "Bestia",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 90,
+  "bb": 12,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "FACTURA SORPRESA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D4"
+    ],
+    "desc": [
+     "El rival pierde 2 de COR y la sombra de una duda",
+     "que le durará hasta el próximo aniversario."
+    ]
+   },
+   {
+    "name": "CAÍDA LIBRE",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "Si el rival dice \"tú decide\", esta carta le devuelve",
+     "la decisión y la culpa a partes iguales."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · MIRADA CLÍNICA:",
+   "lines": [
+    "El rival debe superar una salvación de SAB CD 14 o queda",
+    "CONVENCIDO DE QUE LA LISTA SE HACE SOLA."
+   ]
+  },
+  "quote": [
+   "«Nos mira, toma notas y pregunta \"¿y cómo te hace sentir eso?\"»",
+   "«Y de golpe lo que era un chiste se convierte en una infancia difícil.»"
+  ],
+  "attention": [
+   "Atención: esta carta no da la razón a nadie; cobra a los dos.",
+   "Si el rival llora, la sesión se prolonga y la verdad sale a pasear."
+  ],
+  "seal": "Aprobado por la Mesa",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 81,
+  "slug": "081-la-terapia-de-pareja",
+  "code": "CÓD. CAS. 081",
+  "exp": "EXP. Nº 081/110",
+  "title": "LA TERAPIA DE PAREJA",
+  "subtitle": "El Campo Neutral",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 60,
+  "bb": 8,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "RECORDATORIO PERPETUO",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de VOL CD 12 o queda",
+     "CONVENCIDO DE QUE ESTO ES AMOR."
+    ]
+   },
+   {
+    "name": "NUDO EN LA GARGANTA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 2 de BB y su pareja pierde 1 de COR;",
+     "los dos culpan al banco y quedan en paz (por ahora)."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · ZONA DE PAZ VIGILADA:",
+   "lines": [
+    "Una vez por turno, si el rival sonríe, esta carta le quita",
+    "1 de PACIENCIA y le devuelve la sonrisa con intereses."
+   ]
+  },
+  "quote": [
+   "«Una hora a la semana para hablar de lo que llevas cinco años callando.»",
+   "«Y una tarea para casa que se convierte en otra discusión.»"
+  ],
+  "attention": [
+   "Atención: esta carta abre la caja de Pandora y luego pregunta cómo te sientes.",
+   "Si el rival dice \"no me siento escuchado\", el precio de la hora sube."
+  ],
+  "seal": "Sello de la Suegra",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 82,
+  "slug": "082-la-comunicacion",
+  "code": "CÓD. CAS. 082",
+  "exp": "EXP. Nº 082/110",
+  "title": "LA COMUNICACIÓN",
+  "subtitle": "El Teléfono Roto por Diseño",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 100,
+  "bb": 13,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "LLAMADA A LA SUEGRA",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D6"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de SAB CD 13 o queda",
+     "convencido de que tiene razón y peor para todos."
+    ]
+   },
+   {
+    "name": "PROMESA DE AÑO NUEVO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "Si el rival se ríe, pierde 2 de COR; si no se ríe,",
+     "pierde 2 de PACIENCIA y la fe en el amor."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · CANAL CON INTERFERENCIAS:",
+   "lines": [
+    "Si el rival la critica, esta carta le devuelve la crítica",
+    "con un detalle que él creía olvidado."
+   ]
+  },
+  "quote": [
+   "«Me lo explicas y no lo entiendo; me lo explico yo y no lo escuchas.»",
+   "«Y los dos usamos las palabras que mejor nos enojan.»"
+  ],
+  "attention": [
+   "Atención: esta carta amplifica el mensaje y distorsiona la intención.",
+   "Si el rival dice \"no es lo que quise decir\", ya es la tercera vez."
+  ],
+  "seal": "Tres Veces Prometido",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 83,
+  "slug": "083-el-yo-grito-tu-escuchas",
+  "code": "CÓD. CAS. 083",
+  "exp": "EXP. Nº 083/110",
+  "title": "EL \"YO GRITO, TÚ ESCUCHAS\"",
+  "subtitle": "El Diálogo en Volumen Alto",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 70,
+  "bb": 9,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "SONRISA DE COMPROMISO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 2 de PACIENCIA y el control remoto,",
+     "que ahora está en manos del perro."
+    ]
+   },
+   {
+    "name": "CAFÉ DE LA MAÑANA (FRÍO)",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de AGI CD 13 o llega tarde",
+     "a la cena y con la excusa del tráfico."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · TERAPIA DE CHOQUE:",
+   "lines": [
+    "Si el rival se disculpa, esta carta gana +2 de BB",
+    "y le cobra la cena del viernes."
+   ]
+  },
+  "quote": [
+   "«Yo hablo claro; ella dice que grito.»",
+   "«Y cuando ella habla claro, yo digo que exagera.»"
+  ],
+  "attention": [
+   "Atención: esta carta se juega en decibelios y se gana por agotamiento.",
+   "Si el rival se calla, no está escuchando: está cargando."
+  ],
+  "seal": "Firmado con Bolígrafo Ajeno",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 84,
+  "slug": "084-el-lenguaje-del-amor",
+  "code": "CÓD. CAS. 084",
+  "exp": "EXP. Nº 084/110",
+  "title": "EL LENGUAJE DEL AMOR",
+  "subtitle": "El Diccionario de las Ilusiones",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 40,
+  "bb": 14,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "INVITACIÓN DE ÚLTIMA HORA",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de PACIENCIA y 1 de COR por cada plato",
+     "que lavó su pareja mientras él miraba el teléfono."
+    ]
+   },
+   {
+    "name": "MORDISCO DE SOLEDAD",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 2 de PACIENCIA y 1 de COR, y explica su vida",
+     "a un desconocido en la barra del bar."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · TRADUCCIÓN SIMULTÁNEA:",
+   "lines": [
+    "Una vez por turno, esta carta puede cancelar una salida",
+    "del rival y sustituirla por \"cena en casa\"."
+   ]
+  },
+  "quote": [
+   "«Ella necesita palabras; yo le compro una cafetera.»",
+   "«Yo necesito sexo; ella me lava la ropa.»"
+  ],
+  "attention": [
+   "Atención: esta carta traduce afecto en todo lo contrario y cobra el malentendido.",
+   "Si el rival acierta el gesto, la cena se convierte en luna de miel (por una noche)."
+  ],
+  "seal": "Firmado bajo Presión",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 85,
+  "slug": "085-los-hijos",
+  "code": "CÓD. CAS. 085",
+  "exp": "EXP. Nº 085/110",
+  "title": "LOS HIJOS",
+  "subtitle": "Los Nuevos Dueños de la Casa",
+  "type": "Bestia",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 80,
+  "bb": 10,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "HORA DE LA VERDAD",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D4"
+    ],
+    "desc": [
+     "El rival pierde 2 de BB y su pareja pierde 1 de COR;",
+     "los dos culpan al banco y quedan en paz (por ahora)."
+    ]
+   },
+   {
+    "name": "SACRIFICIO DE MADRUGADA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de CAR CD 15 o queda",
+     "invitado a comer con la familia política el domingo."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · CADENA DE MANDO:",
+   "lines": [
+    "Si el rival discute, esta carta gana +1 de COR por cada",
+    "\"ya te lo dije\" que se diga en la mesa."
+   ]
+  },
+  "quote": [
+   "«Llegaron sin manual, con turnos y con la certeza de que el mundo es suyo.»",
+   "«Y decidieron que dormir es opcional.»"
+  ],
+  "attention": [
+   "Atención: esta carta convierte la casa en cuartel general y a nosotros en becarios.",
+   "Si el rival sugiere \"tener otro\", los hijos piden refuerzos."
+  ],
+  "seal": "Revisado en la Sobremesa",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 86,
+  "slug": "086-el-nombre-del-bebe",
+  "code": "CÓD. CAS. 086",
+  "exp": "EXP. Nº 086/110",
+  "title": "EL NOMBRE DEL BEBÉ",
+  "subtitle": "La Negociación de las Tres de la Mañana",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 50,
+  "bb": 15,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "CHANTAJE EMOCIONAL",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D10"
+    ],
+    "desc": [
+     "Si el rival intenta cambiar de tema, esta carta lo persigue",
+     "hasta la cocina y le recuerda lo de hace siete años."
+    ]
+   },
+   {
+    "name": "INSUFICIENCIA DE OK",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 2 de COR y la sombra de una duda",
+     "que le durará hasta el próximo aniversario."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · NOMBRE EN DISPUTA:",
+   "lines": [
+    "El rival debe superar una salvación de VOL CD 13 o queda",
+    "OBLIGADO A PEDIR PERDÓN SIN RECORDAR POR QUÉ."
+   ]
+  },
+  "quote": [
+   "«Ella quiere un nombre con \"carácter\"; yo quiero uno que se pueda escribir.»",
+   "«Y la familia política tiene más opiniones que votos en una elección general.»"
+  ],
+  "attention": [
+   "Atención: esta carta se decide con la abuela en la mesa y un registro civil en contra.",
+   "Si el rival dice \"me encanta\", el apellido ya se está negociando."
+  ],
+  "seal": "Sello de Segunda Mano",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 87,
+  "slug": "087-el-embarazo",
+  "code": "CÓD. CAS. 087",
+  "exp": "EXP. Nº 087/110",
+  "title": "EL EMBARAZO",
+  "subtitle": "El Proyecto de Nueve Meses",
+  "type": "Bestia",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 90,
+  "bb": 11,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "BOMBA DE HUMO (EN LA COCINA)",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D6"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de CAR CD 15 o queda",
+     "invitado a comer con la familia política el domingo."
+    ]
+   },
+   {
+    "name": "EMBARGUE EMOCIONAL",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y 2 de PACIENCIA, y la mesa entera",
+     "se queda en silencio hasta que alguien pide la cuenta."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · SÍNTOMAS POR PODER:",
+   "lines": [
+    "Mientras el rival esté en el sofá, esta carta no recibe",
+    "daño y el sofá tampoco."
+   ]
+  },
+  "quote": [
+   "«Tú no estás embarazada, pero tienes que ir a todas las citas y fingir que duele.»",
+   "«Y nadie te trae chocolate.»"
+  ],
+  "attention": [
+   "Atención: esta carta reparte hormonas, visitas médicas y antojos a las tres de la mañana.",
+   "Si el rival pide helado de pepinillos, la noche ya no es tuya."
+  ],
+  "seal": "Pagado con Dolor",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 88,
+  "slug": "088-la-crianza",
+  "code": "CÓD. CAS. 088",
+  "exp": "EXP. Nº 088/110",
+  "title": "LA CRIANZA",
+  "subtitle": "El Campo de Batalla de los Consejos",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 60,
+  "bb": 16,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "SUSPIRO DE PACIENCIA",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 2 de COR y la razón; la suegra gana",
+     "una silla extra en la mesa del domingo."
+    ]
+   },
+   {
+    "name": "PATADA DE LA HIPOTECA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de CON CD 14 o queda",
+     "resoplante durante tres turnos y una sobremesa."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · JURADO DOMÉSTICO:",
+   "lines": [
+    "Esta carta ignora las excusas del rival y ataca otra vez",
+    "si la excusa es \"no me avisaste\"."
+   ]
+  },
+  "quote": [
+   "«Todos saben cómo se cuida a tu hijo: tu madre, su madre, la vecina y el taxista.»",
+   "«Y ninguno lo hace a las tres de la mañana.»"
+  ],
+  "attention": [
+   "Atención: esta carta convoca el juicio eterno de las abuelas.",
+   "Si el rival aplica un método distinto, aparece la crítica automática."
+  ],
+  "seal": "Pagado a Plazos",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 89,
+  "slug": "089-el-pregunta-a-tu-madre",
+  "code": "CÓD. CAS. 089",
+  "exp": "EXP. Nº 089/110",
+  "title": "EL \"PREGUNTA A TU MADRE\"",
+  "subtitle": "La Hotline del Solucionador",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 100,
+  "bb": 12,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "AIRE ACONDICIONADO EMOCIONAL",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "Si el rival intenta huir al trabajo, esta carta le manda",
+     "un audio de seis minutos y otro de siete."
+    ]
+   },
+   {
+    "name": "SENTIMIENTO ENCONTRADO",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "Si el rival intenta huir al trabajo, esta carta le manda",
+     "un audio de seis minutos y otro de siete."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · TELÉFONO DE EMERGENCIA:",
+   "lines": [
+    "Si el rival propone \"hablar como adultos\", esta carta",
+    "le recuerda que el adulto que lava los platos es él."
+   ]
+  },
+  "quote": [
+   "«No importa el problema: la respuesta siempre es su madre.»",
+   "«Y su madre siempre tiene la razón, aunque pregunte sobre la calefacción.»"
+  ],
+  "attention": [
+   "Atención: esta carta transforma una consulta en una intervención familiar.",
+   "Si el rival marca el número, la pareja pierde la autonomía."
+  ],
+  "seal": "Sujeto a Cambios",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 90,
+  "slug": "090-el-es-una-bendicion",
+  "code": "CÓD. CAS. 090",
+  "exp": "EXP. Nº 090/110",
+  "title": "EL \"ES UNA BENDICIÓN\"",
+  "subtitle": "La Ayuda que Ahorca",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 70,
+  "bb": 8,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "CENA FRÍA",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D4"
+    ],
+    "desc": [
+     "Esta carta hace +2 de daño por cada culpa que el rival",
+     "guarde en el cajón de los platos sin lavar."
+    ]
+   },
+   {
+    "name": "ANILLO DE HIERRO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de SAB CD 13 o queda",
+     "convencido de que tiene razón y peor para todos."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · CARGA CELESTE:",
+   "lines": [
+    "Al final de cada turno, esta carta roba 1 ficha de BB al rival",
+    "y la guarda en una cuenta que no piensa compartir."
+   ]
+  },
+  "quote": [
+   "«Nos dicen que tener hijos es una bendición y que ya llegará el dinero.»",
+   "«Espero que la bendición venga con pañales y guardería gratuita.»"
+  ],
+  "attention": [
+   "Atención: esta carta convierte la ternura en una lista de obligaciones.",
+   "Si el rival la repite en la cena, la factura mensual aumenta."
+  ],
+  "seal": "Secreto de Familia",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 91,
+  "slug": "091-el-colegio",
+  "code": "CÓD. CAS. 091",
+  "exp": "EXP. Nº 091/110",
+  "title": "EL COLEGIO",
+  "subtitle": "El Templo de las 7:30",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 40,
+  "bb": 13,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "DISCURSO DE SOBREMESA",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival queda FICHADO: cada vez que opine, todos",
+     "lo miran como a un vendedor de seguros."
+    ]
+   },
+   {
+    "name": "ÚLTIMA PALABRA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival queda emocionado y confundido a la vez: pierde 1 de COR",
+     "y gana una conversación de dos horas en la cama."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · BUROCRACIA ESCOLAR:",
+   "lines": [
+    "El rival pierde 1 de PACIENCIA por cada tarea que",
+    "terminó y nadie notó."
+   ]
+  },
+  "quote": [
+   "«Cada mañana, una batalla por una mochila, un uniforme y un desayuno.»",
+   "«Y cada tarde, reunión de padres para decidir si el recreo es político.»"
+  ],
+  "attention": [
+   "Atención: esta carta convierte la educación en logística militar.",
+   "Si el rival llega tarde, la maestra lo anota en el libro de los condenados."
+  ],
+  "seal": "Sello de Cera y Lágrimas",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 92,
+  "slug": "092-la-ninera",
+  "code": "CÓD. CAS. 092",
+  "exp": "EXP. Nº 092/110",
+  "title": "LA NIÑERA",
+  "subtitle": "La Santa con Tarifa por Hora",
+  "type": "Bestia",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 80,
+  "bb": 9,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "TIRÓN DE MANTA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D6"
+    ],
+    "desc": [
+     "Si el rival dice \"tú decide\", esta carta le devuelve",
+     "la decisión y la culpa a partes iguales."
+    ]
+   },
+   {
+    "name": "DINAMITA EMOCIONAL",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival queda VOLADO: todos sus consejos son ignorados",
+     "y su silla, relegada al garaje."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · SALVACIÓN COTIZADA:",
+   "lines": [
+    "Si el rival propone plan con sus amigos, esta carta",
+    "le recuerda su compromiso con la mesa familiar."
+   ]
+  },
+  "quote": [
+   "«Cuando ella llega, el caos se ordena; cuando se va, fingimos que no existió.»",
+   "«Y mi pareja la llama \"apoyo\"; yo la llamo \"salvación con recibo\".»"
+  ],
+  "attention": [
+   "Atención: esta carta cobra por hora y cobra en cariño al mismo tiempo.",
+   "Si el rival regatea el precio, la niñera sonríe y no vuelve."
+  ],
+  "seal": "Bendecido Contra Mi Voluntad",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 93,
+  "slug": "093-la-cama",
+  "code": "CÓD. CAS. 093",
+  "exp": "EXP. Nº 093/110",
+  "title": "LA CAMA",
+  "subtitle": "El Campo de Batalla de los Dos Lados",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 50,
+  "bb": 14,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "PUNCHLINE DE CUÑADO",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival queda congelado: no puede usar su ataque más fuerte",
+     "en el siguiente turno ni la excusa de \"no me avisaste\"."
+    ]
+   },
+   {
+    "name": "ACUERDO DE SILENCIO",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival queda FICHADO: cada vez que opine, todos",
+     "lo miran como a un vendedor de seguros."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · GUERRA DE POSICIONES:",
+   "lines": [
+    "Si el rival dice \"ya voy\", esta carta le quita 1 de PACIENCIA",
+    "y se queda mirando la puerta."
+   ]
+  },
+  "quote": [
+   "«Yo duermo a la izquierda; ella, a la derecha; el perro, en el medio.»",
+   "«Y la manta tiene su propia política exterior.»"
+  ],
+  "attention": [
+   "Atención: esta carta reparte terreno, almohadas y codazos.",
+   "Si el rival se da la vuelta, empieza la guerra de fronteras."
+  ],
+  "seal": "Café y Lágrimas",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 94,
+  "slug": "094-el-calendario-de-la-pasion",
+  "code": "CÓD. CAS. 094",
+  "exp": "EXP. Nº 094/110",
+  "title": "EL CALENDARIO DE LA PASIÓN",
+  "subtitle": "La Agenda del Deseo",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 90,
+  "bb": 10,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "DEBATE DE PRESUPUESTO",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 2 de PACIENCIA y 1 de COR, y explica su vida",
+     "a un desconocido en la barra del bar."
+    ]
+   },
+   {
+    "name": "CHISME DE PASILLO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival pierde 1 de PACIENCIA y 1 de COR por cada plato",
+     "que lavó su pareja mientras él miraba el teléfono."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · CITA PROGRAMADA:",
+   "lines": [
+    "Si el rival intenta irse a dormir sin hablar, esta carta",
+    "lo sigue hasta la cama y apaga la luz a propósito."
+   ]
+  },
+  "quote": [
+   "«Lo ponemos en el calendario como al dentista: con recordatorio y antelación.»",
+   "«Y si surge un partido, se cambia; si surge sueño, se cancela.»"
+  ],
+  "attention": [
+   "Atención: esta carta reserva un espacio para el amor y luego lo culpa por existir.",
+   "Si el rival dice \"estoy cansado\", el calendario se queda en blanco."
+  ],
+  "seal": "Visto Bueno del Cuñado",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 95,
+  "slug": "095-la-crisis-de-los-50",
+  "code": "CÓD. CAS. 095",
+  "exp": "EXP. Nº 095/110",
+  "title": "LA CRISIS DE LOS 50",
+  "subtitle": "El Implante Capilar del Alma",
+  "type": "Bestia",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 60,
+  "bb": 15,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "REGLAMENTO DE LA CASA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D4"
+    ],
+    "desc": [
+     "El rival pierde 2 de BB y 1 de COR, y su pareja se entera",
+     "de que había una oferta que no pensaba contarle."
+    ]
+   },
+   {
+    "name": "OJO MORADO EMOCIONAL",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de VOL CD 14 o queda",
+     "PENDIENTE DE DISCULPA y habla solo de su niñez."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · SEGUNDA JUVENTUD:",
+   "lines": [
+    "Una vez por turno, esta carta puede traer a la suegra",
+    "a la mesa: el rival pierde 2 de COR y una silla."
+   ]
+  },
+  "quote": [
+   "«Compró una moto, una chaqueta y una excusa.»",
+   "«Y ahora cree que tiene 20 años; yo creo que tiene un seguro carísimo.»"
+  ],
+  "attention": [
+   "Atención: esta carta se compra en rojo y se paga en cuotas.",
+   "Si el rival la mira con lástima, la crisis se acelera."
+  ],
+  "seal": "No Reclamado",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 96,
+  "slug": "096-la-jubilacion",
+  "code": "CÓD. CAS. 096",
+  "exp": "EXP. Nº 096/110",
+  "title": "LA JUBILACIÓN",
+  "subtitle": "El Tiempo Libre en Términos Hostiles",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 100,
+  "bb": 11,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "PÉRDIDA DE CARTERA",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de CON CD 14 o queda",
+     "resoplante durante tres turnos y una sobremesa."
+    ]
+   },
+   {
+    "name": "TREGUA DE AÑO NUEVO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "Si el rival contesta el mensaje, esta carta hace el doble de daño",
+     "y le quita la cena del viernes."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · TIEMPO SIN MANUAL:",
+   "lines": [
+    "Si el rival se queda callado, esta carta le gana 1 de COR",
+    "y le pregunta \"¿te pasa algo?\" con toda tranquilidad."
+   ]
+  },
+  "quote": [
+   "«Toda la vida esperando no trabajar, para terminar trabajando en casa.»",
+   "«Y con más tareas que antes, porque el jefe nunca se va.»"
+  ],
+  "attention": [
+   "Atención: esta carta entrega un océano de tiempo y una lista de la suegra.",
+   "Si el rival descubre el pasatiempo, la jubilación cambia de dueño."
+  ],
+  "seal": "Aprobado por el Perro",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 97,
+  "slug": "097-la-sequia",
+  "code": "CÓD. CAS. 097",
+  "exp": "EXP. Nº 097/110",
+  "title": "LA SEQUÍA",
+  "subtitle": "El Desierto de la Cama",
+  "type": "Bestia",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 70,
+  "bb": 16,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "GOLPE DE REALIDAD",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D6"
+    ],
+    "desc": [
+     "Si el rival se queja, esta carta gana +2 de BB y",
+     "lo invita a pagar la ronda siguiente."
+    ]
+   },
+   {
+    "name": "PÉRDIDA DE LA RAZÓN",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival queda congelado: no puede usar su ataque más fuerte",
+     "en el siguiente turno ni la excusa de \"no me avisaste\"."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · RESERVA HÍDRICA:",
+   "lines": [
+    "Si el rival llega tarde, esta carta gana +1 de daño por cada",
+    "minuto que él llama \"casi\"."
+   ]
+  },
+  "quote": [
+   "«No es que no haya amor: es que se nos acabó el horario.»",
+   "«Y el perro duerme en el centro.»"
+  ],
+  "attention": [
+   "Atención: esta carta se anuncia por códigos, suspiros y miradas a la almohada.",
+   "Si el rival dice \"mañana\", el desierto gana un mes más."
+  ],
+  "seal": "Revisado por Nadie",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · BÁSICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 98,
+  "slug": "098-el-felices-para-siempre",
+  "code": "CÓD. CAS. 098",
+  "exp": "EXP. Nº 098/110",
+  "title": "EL \"FELICES PARA SIEMPRE\"",
+  "subtitle": "El Castillo de la Rutina",
+  "type": "Bestia",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": true,
+  "rare": false,
+  "fullArt": false,
+  "serial": 138,
+  "serialMax": 250,
+  "patience": 40,
+  "bb": 12,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "SILENCIO ADMINISTRATIVO",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival queda VOLADO: todos sus consejos son ignorados",
+     "y su silla, relegada al garaje."
+    ]
+   },
+   {
+    "name": "TERAPIA INVOLUNTARIA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "Si el rival intenta cambiar de tema, esta carta lo persigue",
+     "hasta la cocina y le recuerda lo de hace siete años."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · ETERNIDAD CONYUGAL:",
+   "lines": [
+    "Esta carta no puede ser ignorada: si el rival no la mira,",
+    "pierde 1 de COR y su pareja le pregunta por qué."
+   ]
+  },
+  "quote": [
+   "«Nos lo prometimos delante de todos.»",
+   "«Y ahora toca cumplirlo todos los días, especialmente los martes.»"
+  ],
+  "attention": [
+   "Atención: esta carta convierte una promesa eterna en una costumbre con fecha.",
+   "Si el rival la repite en la boda de otro, hay que fingir ilusión."
+  ],
+  "seal": "Cobrado en Brunch",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · HOLOGRÁFICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 99,
+  "slug": "099-la-separacion-de-bienes",
+  "code": "CÓD. CAS. 099",
+  "exp": "EXP. Nº 099/110",
+  "title": "LA SEPARACIÓN DE BIENES",
+  "subtitle": "El Amor con Anexos",
+  "type": "Herramienta",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": false,
+  "rare": true,
+  "fullArt": false,
+  "serial": null,
+  "serialMax": null,
+  "patience": 80,
+  "bb": 8,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "LUZ DE NEVERA",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de PACIENCIA por cada \"ya voy\" que",
+     "no llega en el plazo prometido."
+    ]
+   },
+   {
+    "name": "ABRAZO DE OSO (FALSO)",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de BB y 1 de COR, y descubre que",
+     "su pareja ya había comprado lo mismo por internet."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · PREVISIÓN AFECTIVA:",
+   "lines": [
+    "Esta carta gana +1 de daño por cada vez que el rival",
+    "dice \"tú decide\" y luego rechaza la decisión."
+   ]
+  },
+  "quote": [
+   "«Lo nuestro es compartir: las cenas, los hijos, el sofá.»",
+   "«Pero la casa está a mi nombre y la tuya a nombre de tu madre.»"
+  ],
+  "attention": [
+   "Atención: esta carta protege lo que tienes y cobra lo que le falta.",
+   "Si el rival pide detalles, el notario ya está escribiendo."
+  ],
+  "seal": "Avalado por la Abuela",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · RARA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 100,
+  "slug": "100-el-plan-b",
+  "code": "CÓD. CAS. 100",
+  "exp": "EXP. Nº 100/110",
+  "title": "EL PLAN B",
+  "subtitle": "El Seguro de Vida Emocional",
+  "type": "Herramienta",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": true,
+  "rare": true,
+  "fullArt": false,
+  "serial": 212,
+  "serialMax": 250,
+  "patience": 50,
+  "bb": 13,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "BESO DE BUENAS NOCHES (RÁPIDO)",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D4"
+    ],
+    "desc": [
+     "Si el rival contesta el mensaje, esta carta hace el doble de daño",
+     "y le quita la cena del viernes."
+    ]
+   },
+   {
+    "name": "CUPIDO CON PORRA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de PER CD 14 o queda",
+     "ENCARGADO DE LA CENA, SIN VOTO NI REMEDIO."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · PROTECCIÓN DE ACTIVOS:",
+   "lines": [
+    "Esta carta puede repetir el ataque del rival, pero con",
+    "peor intención y mejor memoria."
+   ]
+  },
+  "quote": [
+   "«No es que no te quiera: es que tengo un abogado en favoritos.»",
+   "«Por si acaso, cariño. Por si acaso.»"
+  ],
+  "attention": [
+   "Atención: esta carta no se menciona en la cena; se menciona en el juicio.",
+   "Si el rival la descubre, la almohada se convierte en frontera."
+  ],
+  "seal": "Pendiente de Disculpa",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · HOLOGRÁFICA",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 101,
+  "slug": "101-la-suegra-full-art",
+  "code": "CÓD. CAS. 101",
+  "exp": "EXP. Nº 101/110",
+  "title": "LA SUEGRA",
+  "subtitle": "La Emperatriz del Fin de Semana",
+  "type": "Bestia",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": true,
+  "rare": true,
+  "fullArt": true,
+  "serial": 49,
+  "serialMax": 100,
+  "patience": 90,
+  "bb": 14,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "RECORDATORIO PERPETUO",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival queda FICHADO: cada vez que opine, todos",
+     "lo miran como a un vendedor de seguros."
+    ]
+   },
+   {
+    "name": "NUDO EN LA GARGANTA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival queda emocionado y confundido a la vez: pierde 1 de COR",
+     "y gana una conversación de dos horas en la cama."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · DERECHO DINÁSTICO:",
+   "lines": [
+    "El rival pierde 1 de PACIENCIA por cada tarea que",
+    "terminó y nadie notó."
+   ]
+  },
+  "quote": [
+   "«No es que me odie: es que me considera una franquicia.»",
+   "«Y quiere royalties.»"
+  ],
+  "attention": [
+   "Atención: esta carta no se puede bloquear; aparece sin avisar y se queda a comer.",
+   "Si el rival sonríe, la suegra entiende que le está dando permiso."
+  ],
+  "seal": "Revisado por Nadie",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · FULL ART",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 102,
+  "slug": "102-el-cunado-full-art",
+  "code": "CÓD. CAS. 102",
+  "exp": "EXP. Nº 102/110",
+  "title": "EL CUÑADO",
+  "subtitle": "El Asesor Financiero del Desastre",
+  "type": "Bestia",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": false,
+  "rare": true,
+  "fullArt": true,
+  "serial": null,
+  "serialMax": null,
+  "patience": 80,
+  "bb": 15,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "LLAMADA A LA SUEGRA",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D6"
+    ],
+    "desc": [
+     "Si el rival dice \"tú decide\", esta carta le devuelve",
+     "la decisión y la culpa a partes iguales."
+    ]
+   },
+   {
+    "name": "PROMESA DE AÑO NUEVO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival queda VOLADO: todos sus consejos son ignorados",
+     "y su silla, relegada al garaje."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · EMPRENDIMIENTO FAMILIAR:",
+   "lines": [
+    "Si el rival propone plan con sus amigos, esta carta",
+    "le recuerda su compromiso con la mesa familiar."
+   ]
+  },
+  "quote": [
+   "«Me dijo que era una inversión segura: un barco.»",
+   "«Un barco que ya se hundió dos veces. Una por mi dinero y otra por su orgullo.»"
+  ],
+  "attention": [
+   "Atención: sus consejos no son consejos, son una estafa con árbol genealógico.",
+   "Si le prestas atención, te pide una colaboración."
+  ],
+  "seal": "Cobrado en Brunch",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · FULL ART",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 103,
+  "slug": "103-el-grupo-de-whatsapp-full-art",
+  "code": "CÓD. CAS. 103",
+  "exp": "EXP. Nº 103/110",
+  "title": "EL GRUPO DE WHATSAPP",
+  "subtitle": "La Corte Suprema de la Familia Política",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": true,
+  "serial": null,
+  "serialMax": null,
+  "patience": 70,
+  "bb": 10,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "SONRISA DE COMPROMISO",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival queda congelado: no puede usar su ataque más fuerte",
+     "en el siguiente turno ni la excusa de \"no me avisaste\"."
+    ]
+   },
+   {
+    "name": "CAFÉ DE LA MAÑANA (FRÍO)",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival queda FICHADO: cada vez que opine, todos",
+     "lo miran como a un vendedor de seguros."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · NOTIFICACIÓN PERMANENTE:",
+   "lines": [
+    "Si el rival dice \"ya voy\", esta carta le quita 1 de PACIENCIA",
+    "y se queda mirando la puerta."
+   ]
+  },
+  "quote": [
+   "«Se llama \"Familia ♥\". Entré por amor y me quedé por miedo.»",
+   "«Trescientas notificaciones para decidir qué se come el domingo.»"
+  ],
+  "attention": [
+   "Atención: salir del grupo es un acto terrorista; no leerlo, una depresión.",
+   "Si respondes en 30 segundos, ya estás implicado en el juicio del año."
+  ],
+  "seal": "Avalado por la Abuela",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · FULL ART",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 104,
+  "slug": "104-happy-wife-happy-life-full-art",
+  "code": "CÓD. CAS. 104",
+  "exp": "EXP. Nº 104/110",
+  "title": "HAPPY WIFE, HAPPY LIFE",
+  "subtitle": "La Filosofía del Rehén Sonriente",
+  "type": "Herramienta",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": true,
+  "rare": true,
+  "fullArt": true,
+  "serial": 60,
+  "serialMax": 100,
+  "patience": 100,
+  "bb": 16,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "INVITACIÓN DE ÚLTIMA HORA",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 2 de PACIENCIA y 1 de COR, y explica su vida",
+     "a un desconocido en la barra del bar."
+    ]
+   },
+   {
+    "name": "MORDISCO DE SOLEDAD",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival pierde 1 de PACIENCIA y 1 de COR por cada plato",
+     "que lavó su pareja mientras él miraba el teléfono."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · PAZ POR RENDICIÓN:",
+   "lines": [
+    "Si el rival intenta irse a dormir sin hablar, esta carta",
+    "lo sigue hasta la cama y apaga la luz a propósito."
+   ]
+  },
+  "quote": [
+   "«No es una filosofía: es un acuerdo de rendición con flores.»",
+   "«Firmado por mí. Decorado por ella.»"
+  ],
+  "attention": [
+   "Atención: esta carta convierte cada discusión en una derrota educada.",
+   "Si el rival parece contento, probablemente ya firmó."
+  ],
+  "seal": "Pendiente de Disculpa",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · FULL ART",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 105,
+  "slug": "105-el-sofa-full-art",
+  "code": "CÓD. CAS. 105",
+  "exp": "EXP. Nº 105/110",
+  "title": "EL SOFÁ",
+  "subtitle": "El Trono de la Rendición",
+  "type": "Terreno",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": true,
+  "serial": null,
+  "serialMax": null,
+  "patience": 60,
+  "bb": 10,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "DEBATE DE PRESUPUESTO",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y su pareja gana 2 de PACIENCIA,",
+     "porque el argumento era tuyo desde el principio."
+    ]
+   },
+   {
+    "name": "CHISME DE PASILLO",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival pierde 1 de COR y su pareja gana 2 de PACIENCIA,",
+     "porque el argumento era tuyo desde el principio."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · ZONA DE CONFORT:",
+   "lines": [
+    "Si el rival pide ayuda, esta carta le asigna la tarea",
+    "más incómoda y le da las gracias por adelantado."
+   ]
+  },
+  "quote": [
+   "«Aquí me siento a pensar en lo que dije mal hace siete años.»",
+   "«Ella grita desde la cocina y yo finjo que el cojín me absorbe.»"
+  ],
+  "attention": [
+   "Atención: este territorio se pierde cada vez que suena el teléfono con su nombre.",
+   "Si el rival se sienta en el medio, la negociación ha terminado."
+  ],
+  "seal": "Sello de Segunda Mano",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · FULL ART",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 106,
+  "slug": "106-el-control-remoto-full-art",
+  "code": "CÓD. CAS. 106",
+  "exp": "EXP. Nº 106/110",
+  "title": "EL CONTROL REMOTO",
+  "subtitle": "El Cetro del Sofá",
+  "type": "Herramienta",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": true,
+  "serial": null,
+  "serialMax": null,
+  "patience": 50,
+  "bb": 9,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "REGLAMENTO DE LA CASA",
+    "sub": "d20+5 contra BB · VOL",
+    "damage": [
+     "10",
+     "+1D4"
+    ],
+    "desc": [
+     "El rival queda emocionado y confundido a la vez: pierde 1 de COR",
+     "y gana una conversación de dos horas en la cama."
+    ]
+   },
+   {
+    "name": "OJO MORADO EMOCIONAL",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "Si el rival se queja, esta carta gana +2 de BB y",
+     "lo invita a pagar la ronda siguiente."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · PODER DE UN DEDO:",
+   "lines": [
+    "El rival pierde 1 de COR por cada compra conjunta",
+    "que empezó con \"es una inversión\"."
+   ]
+  },
+  "quote": [
+   "«En esta casa se decide por mayoría absoluta: la suya.»",
+   "«Tengo el control remoto, pero sin baterías. Ella tiene el botón y las decisiones.»"
+  ],
+  "attention": [
+   "Atención: ganar la guerra del control remoto no sirve si el rival controla el router.",
+   "Si el rival dice \"lo que tú quieras\", ya perdió el canal."
+  ],
+  "seal": "Pagado con Dolor",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · FULL ART",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 107,
+  "slug": "107-la-carga-mental-full-art",
+  "code": "CÓD. CAS. 107",
+  "exp": "EXP. Nº 107/110",
+  "title": "LA CARGA MENTAL",
+  "subtitle": "La Dama Invisible de la Casa",
+  "type": "Bestia",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": false,
+  "rare": true,
+  "fullArt": true,
+  "serial": null,
+  "serialMax": null,
+  "patience": 50,
+  "bb": 14,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "LISTA DE AGRAVIOS",
+    "sub": "d20+5 contra BB · CON",
+    "damage": [
+     "10",
+     "+1D4"
+    ],
+    "desc": [
+     "Esta carta hace +2 de daño por cada culpa que el rival",
+     "guarde en el cajón de los platos sin lavar."
+    ]
+   },
+   {
+    "name": "VÓMITO DE VERDAD",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "20",
+     "+1D8"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de SAB CD 13 o queda",
+     "convencido de que tiene razón y peor para todos."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · TRABAJO NO REMUNERADO:",
+   "lines": [
+    "Al final de cada turno, esta carta roba 1 ficha de BB al rival",
+    "y la guarda en una cuenta que no piensa compartir."
+   ]
+  },
+  "quote": [
+   "«No es un monstruo con dientes: es una lista que vive en la cabeza de ella.»",
+   "«Y la mía solo contiene \"hacer la maleta\" y \"preguntar qué falta\".»"
+  ],
+  "attention": [
+   "Atención: esta carta no se puede compartir, aunque ellos digan \"ya te ayudo\".",
+   "Si el rival pregunta \"¿ya está?\", la carga mental gana 2 de COR."
+  ],
+  "seal": "Archivado en la Nevera",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · FULL ART",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 108,
+  "slug": "108-la-hipoteca-full-art",
+  "code": "CÓD. CAS. 108",
+  "exp": "EXP. Nº 108/110",
+  "title": "LA HIPOTECA",
+  "subtitle": "El Amor con Interés Compuesto",
+  "type": "Terreno",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": true,
+  "rare": true,
+  "fullArt": true,
+  "serial": 8,
+  "serialMax": 100,
+  "patience": 90,
+  "bb": 15,
+  "ko": 2,
+  "attacks": [
+   {
+    "name": "BOMBA DE HUMO (EN LA COCINA)",
+    "sub": "d20+5 contra BB · CAR",
+    "damage": [
+     "30",
+     "+1D6"
+    ],
+    "desc": [
+     "Si el rival se queja, esta carta gana +2 de BB y",
+     "lo invita a pagar la ronda siguiente."
+    ]
+   },
+   {
+    "name": "EMBARGUE EMOCIONAL",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival queda congelado: no puede usar su ataque más fuerte",
+     "en el siguiente turno ni la excusa de \"no me avisaste\"."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · TREINTA AÑOS DE AMOR:",
+   "lines": [
+    "Si el rival llega tarde, esta carta gana +1 de daño por cada",
+    "minuto que él llama \"casi\"."
+   ]
+  },
+  "quote": [
+   "«La casa es nuestra: la hipoteca, también.»",
+   "«Y por algún motivo los números solo me miran a mí.»"
+  ],
+  "attention": [
+   "Atención: esta carta se firma con euforia, se paga a los 60 y se explica en terapia.",
+   "Si el rival dice \"mi casa\", que revise el contrato."
+  ],
+  "seal": "Sin Devolución",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "TERRENO DEL HOGAR · FULL ART",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 109,
+  "slug": "109-el-felices-para-siempre-full-art",
+  "code": "CÓD. CAS. 109",
+  "exp": "EXP. Nº 109/110",
+  "title": "EL \"FELICES PARA SIEMPRE\"",
+  "subtitle": "El Castillo de la Rutina",
+  "type": "Bestia",
+  "rarity": "Común",
+  "rarityRaw": "COMÚN",
+  "holo": false,
+  "rare": false,
+  "fullArt": true,
+  "serial": null,
+  "serialMax": null,
+  "patience": 40,
+  "bb": 12,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "SILENCIO ADMINISTRATIVO",
+    "sub": "d20+5 contra BB · AGI",
+    "damage": [
+     "20",
+     "+1D12"
+    ],
+    "desc": [
+     "El rival queda VOLADO: todos sus consejos son ignorados",
+     "y su silla, relegada al garaje."
+    ]
+   },
+   {
+    "name": "TERAPIA INVOLUNTARIA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "40",
+     "+1D12"
+    ],
+    "desc": [
+     "Si el rival intenta cambiar de tema, esta carta lo persigue",
+     "hasta la cocina y le recuerda lo de hace siete años."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · ETERNIDAD CONYUGAL:",
+   "lines": [
+    "Esta carta no puede ser ignorada: si el rival no la mira,",
+    "pierde 1 de COR y su pareja le pregunta por qué."
+   ]
+  },
+  "quote": [
+   "«Nos lo prometimos delante de todos.»",
+   "«Y ahora toca cumplirlo todos los días, especialmente los martes.»"
+  ],
+  "attention": [
+   "Atención: esta carta convierte una promesa eterna en una costumbre con fecha.",
+   "Si el rival la repite en la boda de otro, hay que fingir ilusión."
+  ],
+  "seal": "Cobrado en Brunch",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "BESTIA DEL MATRIMONIO · FULL ART",
+  "credit": "KEEP CALM CASADOS"
+ },
+ {
+  "id": 110,
+  "slug": "110-el-plan-b-full-art",
+  "code": "CÓD. CAS. 110",
+  "exp": "EXP. Nº 110/110",
+  "title": "EL PLAN B",
+  "subtitle": "El Seguro de Vida Emocional",
+  "type": "Herramienta",
+  "rarity": "Rara",
+  "rarityRaw": "RARA",
+  "holo": true,
+  "rare": true,
+  "fullArt": true,
+  "serial": 82,
+  "serialMax": 100,
+  "patience": 50,
+  "bb": 13,
+  "ko": 1,
+  "attacks": [
+   {
+    "name": "BESO DE BUENAS NOCHES (RÁPIDO)",
+    "sub": "d20+5 contra BB · SAB",
+    "damage": [
+     "30",
+     "+1D4"
+    ],
+    "desc": [
+     "Si el rival contesta el mensaje, esta carta hace el doble de daño",
+     "y le quita la cena del viernes."
+    ]
+   },
+   {
+    "name": "CUPIDO CON PORRA",
+    "sub": "d20+5 contra BB · PER",
+    "damage": [
+     "30",
+     "+1D10"
+    ],
+    "desc": [
+     "El rival debe superar una salvación de PER CD 14 o queda",
+     "ENCARGADO DE LA CENA, SIN VOTO NI REMEDIO."
+    ]
+   }
+  ],
+  "skill": {
+   "label": "HABILIDAD · PROTECCIÓN DE ACTIVOS:",
+   "lines": [
+    "Esta carta puede repetir el ataque del rival, pero con",
+    "peor intención y mejor memoria."
+   ]
+  },
+  "quote": [
+   "«No es que no te quiera: es que tengo un abogado en favoritos.»",
+   "«Por si acaso, cariño. Por si acaso.»"
+  ],
+  "attention": [
+   "Atención: esta carta no se menciona en la cena; se menciona en el juicio.",
+   "Si el rival la descubre, la almohada se convierte en frontera."
+  ],
+  "seal": "Pendiente de Disculpa",
+  "weakness": "x2",
+  "resist": "-20",
+  "resIcon": "AI",
+  "banner": "HERRAMIENTA DEL HOGAR · FULL ART",
+  "credit": "KEEP CALM CASADOS"
+ }
+]
