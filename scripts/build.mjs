@@ -981,13 +981,13 @@ const openSourceBody = `<section class="page-hero band--red">
         <span class="license-name">${esc(config.codeLicense)}</span>
         <h3>Código de la web</h3>
         <p>Puedes copiar, modificar y distribuir el código de este sitio, también para proyectos comerciales, siempre que conserves el aviso de copyright y la licencia. Hecho con Node.js, HTML, CSS y JavaScript de andar por casa.</p>
-        <p><a href="LICENSE">Ver texto completo de la licencia MIT</a></p>
+        <p><a href="https://opensource.org/license/mit/" target="_blank" rel="noopener">Ver texto completo de la licencia MIT</a></p>
       </div>
       <div class="license-card">
         <span class="license-name">${esc(config.contentLicense)}</span>
         <h3>Cartas, textos e ilustraciones</h3>
         <p>Puedes jugar, imprimir, compartir y remezclar las cartas y sus textos gratis. Debes acreditar el proyecto, no puedes venderlo y debes compartir igual. Si haces una versión peor, también; si es mejor, avísanos y te invitamos al brunch.</p>
-        <p><a href="LICENSE-CONTENT.md">Ver resumen y atribución de la licencia de contenido</a></p>
+        <p><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">Ver los términos oficiales de CC BY-NC-SA 4.0</a></p>
       </div>
     </div>
     <div class="callout mt-2"><p><strong>Resumen sin abogados:</strong> úsalo, disfrútalo, dale crédito. No lo vendas. No lo registres como tuyo. Y no nos demandes: acabaríamos jugando a las cartas en el juzgado de familia.</p></div>
@@ -1040,9 +1040,9 @@ npm run deploy
 # publica dist/ en la rama gh-pages</pre>
       </div>
       <div>
-        <h3>GitHub Pages y GitHub Actions</h3>
-        <p>El flujo automático está en <code class="inline-code">.github/workflows/deploy.yml</code>. Cada push a <strong>main</strong> vuelve a construir el sitio y lo publica en <strong>gh-pages</strong> usando la dependencia <code class="inline-code">gh-pages</code>.</p>
-        <p>Después, en GitHub: <strong>Settings → Pages → Deploy from a branch → gh-pages / (root)</strong>. Si prefieres desplegar desde tu máquina, puedes usar <code class="inline-code">npm run deploy</code> y configurar la página igual.</p>
+        <h3>GitHub Pages con gh-pages</h3>
+        <p><code class="inline-code">npm run deploy</code> construye el sitio en <strong>dist/</strong> y publica el resultado en la rama <strong>gh-pages</strong> usando la dependencia <code class="inline-code">gh-pages</code>.</p>
+        <p>La primera vez, en GitHub ve a <strong>Settings → Pages → Deploy from a branch → gh-pages / (root)</strong>. Después, repite <code class="inline-code">npm run deploy</code> para publicar los cambios.</p>
         <div class="callout"><p><strong>Consejo:</strong> no juegues con la rama <code class="inline-code">gh-pages</code> a mano salvo que sepas lo que haces. Es como la letra pequeña de un contrato prenupcial: mejor no tocarla.</p></div>
       </div>
     </div>
@@ -1085,9 +1085,6 @@ fs.cpSync(path.join(SRC, 'assets'), path.join(DIST, 'assets'), { recursive: true
 fs.cpSync(path.join(ROOT, 'public'), DIST, { recursive: true });
 fs.mkdirSync(path.join(DIST, 'assets', 'data'), { recursive: true });
 fs.copyFileSync(path.join(SRC, 'data', 'cards.json'), path.join(DIST, 'assets', 'data', 'cards.json'));
-fs.copyFileSync(path.join(ROOT, 'LICENSE'), path.join(DIST, 'LICENSE'));
-fs.copyFileSync(path.join(ROOT, 'LICENSE-CONTENT.md'), path.join(DIST, 'LICENSE-CONTENT.md'));
-
 function writePage(relative, html) {
   const file = path.join(DIST, relative);
   fs.mkdirSync(path.dirname(file), { recursive: true });

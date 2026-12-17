@@ -4,10 +4,10 @@
   "private": true,
   "type": "module",
   "description": "Web open-source de KEEP CALM CASADOS: 110 cartas sobre la vida en pareja, reglas absurdas, slideshow participativo y despliegue en GitHub Pages.",
-  "license": "",
+  "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/lluisagsuti/keep-calm-casados.git"
+    "url": "https://github.com/lluisagusti/keep-calm-casados.git"
   },
   "scripts": {
     "build": "node scripts/build.mjs",
