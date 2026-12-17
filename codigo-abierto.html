@@ -131,9 +131,9 @@ npm run deploy
 # publica dist/ en la rama gh-pages</pre>
       </div>
       <div>
-        <h3>GitHub Pages y GitHub Actions</h3>
-        <p>El flujo automático está en <code class="inline-code">.github/workflows/deploy.yml</code>. Cada push a <strong>main</strong> vuelve a construir el sitio y lo publica en <strong>gh-pages</strong> usando la dependencia <code class="inline-code">gh-pages</code>.</p>
-        <p>Después, en GitHub: <strong>Settings → Pages → Deploy from a branch → gh-pages / (root)</strong>. Si prefieres desplegar desde tu máquina, puedes usar <code class="inline-code">npm run deploy</code> y configurar la página igual.</p>
+        <h3>GitHub Pages con gh-pages</h3>
+        <p><code class="inline-code">npm run deploy</code> construye el sitio en <strong>dist/</strong> y publica el resultado en la rama <strong>gh-pages</strong> usando la dependencia <code class="inline-code">gh-pages</code>.</p>
+        <p>La primera vez, en GitHub ve a <strong>Settings → Pages → Deploy from a branch → gh-pages / (root)</strong>. Después, repite <code class="inline-code">npm run deploy</code> para publicar los cambios.</p>
         <div class="callout"><p><strong>Consejo:</strong> no juegues con la rama <code class="inline-code">gh-pages</code> a mano salvo que sepas lo que haces. Es como la letra pequeña de un contrato prenupcial: mejor no tocarla.</p></div>
       </div>
     </div>
