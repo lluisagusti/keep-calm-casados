@@ -18,6 +18,7 @@ Estas cartas tienen más excusas que invitados y menos tiempo libre que una sueg
 
 </div>
 
+
 ## Qué incluye
 
 - **110 cartas** en `src/data/cards.json`, con imágenes WebP optimizadas.
@@ -38,16 +39,6 @@ Estas cartas tienen más excusas que invitados y menos tiempo libre que una sueg
 
 El índice calcula las categorías a partir de los datos de las cartas, como `type`, `rarity`, `holo`, `fullArt` y `rare`.
 
-## Configuración
-
-Edita `src/site.json`:
-
-- `repoUrl`: URL del repositorio en GitHub.
-- `siteUrl`: URL pública del sitio. Se usa, entre otros lugares, para las imágenes Open Graph.
-- `originalGameUrl` y `originalGameLabel`: enlace y nombre del juego original para los créditos.
-- `codeLicense` y `contentLicense`: licencias que muestra el sitio.
-
-La URL configurada actualmente es `https://lluisagusti.github.io/keep-calm-casados`.
 
 ## Créditos y licencias
 
