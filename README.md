@@ -1,4 +1,4 @@
-# KEEP CALM CASADOS — web del juego de cartas
+# KEEP CALM CASADOS
 
 Sitio estático, mobile-first y open-source para **KEEP CALM CASADOS**, una colección fan de 110 cartas paródicas inspirada en el universo de **Warhammer 40K**. Es un proyecto no oficial y no está afiliado al juego original.
 
