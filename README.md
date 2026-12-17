@@ -4,6 +4,20 @@ Sitio estático, mobile-first y open-source para **KEEP CALM CASADOS**, una cole
 
 Incluye reglas para jugar, un índice de cartas por categorías, una ficha individual por carta y un **Modo risa**: un slideshow que se maneja con gestos en móvil, clics en escritorio o las flechas del teclado.
 
+## Muestras del mazo
+
+Estas cartas tienen más excusas que invitados y menos tiempo libre que una suegra con llaves:
+
+<div align="center">
+
+| El futuro que nunca llega | El héroe de un solo plato | El invierno en voz baja |
+|:---:|:---:|:---:|
+| <img src="src/assets/cards/thumb/025-el-ya-voy.webp" alt="El Ya Voy" width="220"> | <img src="src/assets/cards/thumb/031-el-hombre-que-ayuda.webp" alt="El Hombre que Ayuda" width="220"> | <img src="src/assets/cards/thumb/036-el-no-estoy-enojada.webp" alt="El No Estoy Enojada" width="220"> |
+| **El "Ya Voy"** | **El Hombre que "Ayuda"** | **El "No Estoy Enojada"** |
+| Puede significar "en cinco minutos" o "cuando se acabe la serie". | Supervisa, calienta y pide una medalla por ayudar. | Tiene una memoria perfecta y una cara que no perdona. |
+
+</div>
+
 ## Qué incluye
 
 - **110 cartas** en `src/data/cards.json`, con imágenes WebP optimizadas.
