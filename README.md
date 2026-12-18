@@ -2,7 +2,9 @@
 
 **KEEP CALM CASADOS**, una colección fan de 110 cartas paródicas inspirada en el universo de **Warhammer 40K**. Es un proyecto no oficial y no está afiliado al juego original.
 
-[Explorar la colección](https://lluisagusti.github.io/keep-calm-casados/cartas.html) · [Modo risa](https://lluisagusti.github.io/keep-calm-casados/modo-risa.html) · [Consultar las reglas](https://lluisagusti.github.io/keep-calm-casados/reglas.html)
+[Explorar la colección](https://lluisagusti.github.io/keep-calm-casados/index.html) · [Modo risa](https://lluisagusti.github.io/keep-calm-casados/modo-risa.html) · [Consultar las reglas](https://lluisagusti.github.io/keep-calm-casados/reglas.html)
+
+
 ## Muestras del mazo
 
 Estas cartas tienen más excusas que invitados y menos tiempo libre que una suegra con llaves:
